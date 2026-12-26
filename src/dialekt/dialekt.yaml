@@ -1,0 +1,269 @@
+title: Dialekt und Standardsprache
+description: Merkmale von Dialekten bei Wörtern, Lauten und Grammatik und wann Dialekt passt.
+competencies: [dialekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Beim Bäcker
+    blocks:
+      - type: text
+        text: |
+          Du bist zu Besuch in Berlin, München, Freiburg und Köln. Überall willst du ein Brötchen kaufen. In München
+          hörst du „Semmel“, in Freiburg „Weckle“, in Berlin „Schrippe“, in Köln „Brötchen“. Alle meinen dasselbe.
+          Was verraten die Wörter über die Menschen, die sie benutzen?
+  - type: section
+    id: erklaerung
+    title: Woran du einen Dialekt erkennst
+    blocks:
+      - type: text
+        text: |
+          Ein **Dialekt** ist die Sprache einer Region mit eigenen Wörtern, Lauten und Regeln. Die
+          **Standardsprache** gilt überall. Dazwischen liegt die **regionale Umgangssprache**: weitgehend
+          Standardsprache mit einzelnen Merkmalen der Region. Ein Dialekt ist nicht falsch. Er hat seine eigenen
+          Regeln.
+      - type: table
+        caption: "Wörter: Wie heißt das Brötchen?"
+        header: [Region, Wort]
+        rows:
+          - [Bayern und Österreich, Semmel]
+          - ["Schwaben, Baden", "Weckle, Weck"]
+          - ["Berlin, Norden Brandenburgs", Schrippe]
+          - [Hamburg (früher), Rundstück]
+      - type: text
+        text: |
+          „Rundstück“ hört man heute kaum noch. Dialektwörter können verschwinden, wenn viele lieber „Brötchen“
+          sagen.
+      - type: table
+        caption: "Laute: Wie klingt es im Norden?"
+        header: [Niederdeutsch, Standard]
+        rows:
+          - [Water, Wasser]
+          - [Appel, Apfel]
+          - [maken, machen]
+      - type: text
+        text: |
+          Niederdeutsch (Plattdeutsch) gilt heute als eigene Regionalsprache mit eigenen Dialekten. Die Grenze
+          zwischen „maken“ und „machen“ heißt Benrather Linie. **Grammatik:** Im Süden steht vor Vornamen oft der
+          Artikel („der Paul“, „die Anna“), im Norden meist nicht. Auch im Berlinischen gibt es Merkmale: „ick“
+          für „ich“, „det“ für „das“, „keene“ für „keine“.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: broetchen
+        text: Ordne jeder Region ihr Wort für das Brötchen zu.
+        explanation: Die Verteilung zeigt der Atlas zur deutschen Alltagssprache.
+        pairs:
+          - { left: Bayern, right: Semmel }
+          - { left: Baden, right: Weckle }
+          - { left: Berlin, right: Schrippe }
+          - { left: Westfalen, right: Brötchen }
+      - type: categorization
+        id: merkmale
+        text: Was unterscheidet die Form von der Standardsprache?
+        criterion: Art des Merkmals
+        categories: [Wort, Laut, Grammatik]
+        explanation: "Ein anderes Wort, ein anderer Laut im selben Wort oder eine andere Regel im Satz."
+        items:
+          - text: "„Schrippe“ für „Brötchen“"
+            category: Wort
+            hint: Ist nur die Aussprache anders, oder heißt die Sache ganz anders?
+            reason: Ein ganz anderes Wort für dieselbe Sache.
+          - text: "„Water“ für „Wasser“"
+            category: Laut
+            hint: Vergleiche die beiden Wörter Buchstabe für Buchstabe.
+            reason: Dasselbe Wort, nur t statt ss.
+          - text: "„der Paul“ für „Paul“"
+            category: Grammatik
+            hint: Kommt ein Wort hinzu, das zum Satzbau gehört?
+            reason: Der Artikel vor dem Vornamen ist eine Regel der Grammatik.
+          - text: "„maken“ für „machen“"
+            category: Laut
+            hint: Vergleiche die beiden Wörter Buchstabe für Buchstabe.
+            reason: Dasselbe Wort, k statt ch.
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          links: Dialekt
+          rechts: Standardsprache
+          mitte: regionale Umgangssprache
+          einordnungen:
+            - text: Ick hab det ooch nich jesehn.
+              stufe: 1
+              auch: [2]
+              merkmale: ["„ick“, „det“, „ooch“ und „jesehn“ weichen in Wörtern und Lauten ab."]
+              falsch:
+                - Alle Wörter und Formen sind Standardsprache.
+                - Nur ein regionales Wort, sonst ist der Satz Standard.
+              hinweis: Zähle, wie viele Wörter anders sind als im Wörterbuch.
+            - text: Ich hab das nich gesehen.
+              stufe: 3
+              auch: [4]
+              merkmale: ["Nur „hab“ und „nich“ sind kürzer, der Rest ist Standard."]
+              falsch:
+                - Fast jedes Wort klingt anders als in der Standardsprache.
+                - Alle Wörter und Formen sind Standardsprache.
+              hinweis: Die meisten Wörter stehen so im Wörterbuch.
+            - text: Ich habe das nicht gesehen.
+              stufe: 5
+              merkmale: ["Wörter, Laute und Grammatik sind Standardsprache."]
+              falsch:
+                - "„nicht“ ist ein Merkmal der Region."
+                - Fast jedes Wort klingt anders als in der Standardsprache.
+              hinweis: Suche nach einem Wort, das es im Wörterbuch nicht gibt.
+            - text: Wat maakst du?
+              stufe: 1
+              auch: [2]
+              merkmale: ["„wat“ und „maakst“ folgen den Lauten des Niederdeutschen."]
+              falsch:
+                - "Nur der Artikel vor Namen ist regional."
+                - Alle Wörter und Formen sind Standardsprache.
+              hinweis: Vergleiche mit „Was machst du?“.
+            - text: Weißt du, wo der Paul ist?
+              stufe: 4
+              auch: [3]
+              merkmale: ["Nur der Artikel vor dem Vornamen zeigt die Region."]
+              falsch:
+                - "Fast jedes Wort klingt anders als in der Standardsprache."
+                - "„wo“ ist ein Dialektwort."
+              hinweis: Alle Wörter sind Standard. Gibt es eine Regel, die nur im Süden üblich ist?
+            - text: Ham se keene Würschte mehr?
+              stufe: 1
+              auch: [2]
+              merkmale: ["„Ham se“, „keene“ und „Würschte“ weichen ab."]
+              falsch:
+                - Nur ein Wort ist regional, sonst ist der Satz Standard.
+                - Alle Wörter und Formen sind Standardsprache.
+              hinweis: Sprich den Satz und vergleiche mit „Haben Sie keine Würste mehr?“.
+        examples:
+          accepted:
+            - {
+                answer: { stufe: 1, merkmal: "„ick“, „det“, „ooch“ und „jesehn“ weichen in Wörtern und Lauten ab." },
+                seed: 1,
+              }
+            - {
+                answer: { stufe: 2, merkmal: "„ick“, „det“, „ooch“ und „jesehn“ weichen in Wörtern und Lauten ab." },
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer: { stufe: 5, merkmal: "„ick“, „det“, „ooch“ und „jesehn“ weichen in Wörtern und Lauten ab." },
+                seed: 1,
+              }
+      - type: vue-component
+        id: regler-fassung
+        component: Regler
+        props:
+          modus: fassung
+          links: Dialekt
+          rechts: Standardsprache
+          mitte: regionale Umgangssprache
+          botschaften:
+            - botschaft: Jemand hat heute keine Zeit.
+              ziel: 5
+              fassungen:
+                - { text: "Ick hab heute keene Zeit.", stufe: 1, hinweis: "„Ick“ und „keene“ sind berlinisch." }
+                - { text: "Ich hab heut keine Zeit.", stufe: 3, hinweis: "„hab“ und „heut“ sind verkürzt." }
+                - { text: "Ich habe heute keine Zeit.", stufe: 5, hinweis: "Hier weicht nichts ab." }
+            - botschaft: Jemand hat heute keine Zeit.
+              ziel: 3
+              fassungen:
+                - { text: "Ick hab heute keene Zeit.", stufe: 1, hinweis: "„Ick“ und „keene“ sind berlinisch." }
+                - { text: "Ich hab heut keine Zeit.", stufe: 3, hinweis: "„hab“ und „heut“ sind verkürzt." }
+                - { text: "Ich habe heute keine Zeit.", stufe: 5, hinweis: "Hier weicht nichts ab." }
+            - botschaft: Jemand möchte zwei Brötchen.
+              ziel: 5
+              fassungen:
+                - {
+                    text: "Zwee Schrippen, bitte, wa?",
+                    stufe: 1,
+                    hinweis: "„Zwee“, „Schrippen“ und „wa“ sind berlinisch.",
+                  }
+                - { text: "Zwei Semmeln, bitte.", stufe: 4, hinweis: "„Semmeln“ ist in Bayern und Österreich üblich." }
+                - {
+                    text: "Ich möchte bitte zwei Brötchen.",
+                    stufe: 5,
+                    hinweis: "Ein ganzer Satz ohne regionale Wörter.",
+                  }
+        examples:
+          accepted:
+            - { answer: 2, seed: 1 }
+          rejected:
+            - { answer: 0, seed: 1 }
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          links: Dialekt
+          rechts: Standardsprache
+          mitte: regionale Umgangssprache
+          reihen:
+            - auftrag: Ordne von Dialekt (oben) nach Standardsprache (unten).
+              karten:
+                - {
+                    text: "I håb koa Luscht.",
+                    stufe: 1,
+                    hinweis: "„håb“, „koa“ und „Luscht“ weichen in den Lauten ab.",
+                  }
+                - { text: "Ich hab keine Lust, nee.", stufe: 3, hinweis: "Nur „hab“ und „nee“ sind Alltagssprache." }
+                - { text: "Ich habe keine Lust.", stufe: 5, hinweis: "Hier weicht nichts ab." }
+            - auftrag: Ordne von Dialekt (oben) nach Standardsprache (unten).
+              karten:
+                - {
+                    text: "Dat kann ick nich maken.",
+                    stufe: 1,
+                    hinweis: "„dat“, „ick“ und „maken“ sind Dialektformen.",
+                  }
+                - { text: "Das kann ich nich machen.", stufe: 3, hinweis: "Nur „nich“ ist regional." }
+                - { text: "Das kann ich nicht machen.", stufe: 5, hinweis: "Hier weicht nichts ab." }
+        examples:
+          accepted:
+            - { answer: [0, 1, 2], seed: 1 }
+          rejected:
+            - { answer: [2, 1, 0], seed: 1 }
+      - type: single-choice
+        id: wann
+        text: Wann passt Dialekt besonders gut?
+        explanation: Dialekt zeigt Herkunft und Nähe. Wo alle ihn verstehen und man sich nahe ist, passt er gut.
+        options:
+          - text: Beim Essen mit den Großeltern aus derselben Gegend.
+            correct: true
+            info: Beide verstehen ihn, und er zeigt, dass man zusammengehört.
+          - text: In einer Bewerbung an eine Firma in einer anderen Region.
+            correct: false
+            info: Eine Bewerbung soll überall verstanden werden. Dort passt die Standardsprache.
+          - text: In einer Durchsage am Hauptbahnhof.
+            correct: false
+            info: Viele Reisende kommen von weit her und brauchen die Standardsprache.
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: dialekt-umschreiben
+        task: |
+          Ein Freund schreibt: „Dialekt ist doch nur falsches Deutsch.“ Antworte ihm in drei bis fünf Sätzen. Nenne ein
+          Beispiel aus dieser Seite.
+        points:
+          - text: "Du sagst, dass ein Dialekt eigene Regeln hat und deshalb nicht falsch ist."
+            source: /dialekt/dialekt/#erklaerung
+          - text: "Du nennst ein Beispiel für ein Wort, einen Laut oder eine Grammatikregel."
+            source: /dialekt/dialekt/#erklaerung
+          - text: "Du sagst, was Dialekt leistet: Er zeigt Herkunft und Nähe."
+            source: /dialekt/dialekt/#uebung
+          - text: Du schreibst sachlich, ohne den Freund zu beschimpfen.
+            kind: form
+        solution: |
+          Dialekt ist nicht falsch, er hat eigene Regeln. Im Niederdeutschen heißt es zum Beispiel „Water“ statt
+          „Wasser“, und zwar immer nach demselben Muster. Er zeigt, woher jemand kommt, und schafft Nähe. Wenn alle
+          verstehen sollen, nimmt man die Standardsprache.
+scope: >-
+  Ein Dialekt ist die Sprache einer Region mit eigenen Regeln, die Standardsprache gilt überall, dazwischen die
+  regionale Umgangssprache. Wörter: Semmel (Bayern, Österreich), Weckle (Schwaben, Baden), Schrippe (Berlin),
+  Rundstück (Hamburg, heute selten). Laute: niederdeutsch Water, Appel, maken. Niederdeutsch gilt als eigene
+  Regionalsprache. Grammatik: Artikel vor Vornamen im Süden. Berlinisch ick, det, keene. Dialekt zeigt Herkunft und
+  Nähe und ist nicht falsch.

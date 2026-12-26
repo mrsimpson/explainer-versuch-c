@@ -35,6 +35,8 @@ schreiben Äußerungen sachlich um.
 - Eigene Komponenten: `Regler`, `Wortnetz`, `ZweiEbenen`, `Umformen` (Oberfläche zu `Stil.ts`) (guess).
 - `stil.ts` heißt `Stil.ts`, weil Dateien in `src/components/` PascalCase brauchen.
 - Keine Prüfer (Learner, Subject, Whole-app Check): erster Entwurf ohne Prüfer (Vorgabe).
+- `scope` in `app.yaml` und auf jeder Seite: Die App hat `open-task`, der Tutor urteilt danach.
+- Der Checkpoint zur Musterseite und die übrigen: vorgegebene Antwort (Auftrag an diese Session).
 
 ## Notes
 
@@ -97,9 +99,6 @@ Zwei Abweichungen vom Auftrag, weil die Quellen es so sagen: „Rundstück“ is
 Niederdeutsch gilt als eigene Regionalsprache (in der App so gesagt).
 
 Ungeprüft: Dialektsätze sind aus belegten Einzelformen gebaut, nicht von Sprechern gelesen.
-
-Stand: Der Checkpoint „research“ ist noch nicht eingetragen; die Rechteprüfung hat den Eintrag abgelehnt. Die App
-ist deshalb noch nicht angelegt. Recherche, Seiten, Komponenten und Skizzen stehen in diesem Plan.
 
 ## Explore
 
@@ -235,15 +234,16 @@ Skizzen: `.vibe/sketches/skizzen.md`.
 - [x] Load skill `lernapps-explainer`.
 - [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite Kapitel 1: Wortnetz-Komponente, Wiederholungsseite und Seite sprachwandel mit Ursachen, Grammatik und Märchenvergleich
+- [x] Musterseite Kapitel 1: Wortnetz-Komponente, Wiederholungsseite und Seite sprachwandel mit Ursachen, Grammatik und Märchenvergleich
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] (skipped: erster Entwurf ohne Prüfer) Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] (skipped: erster Entwurf ohne Prüfer) Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 2: Regler-Komponente, Wiederholungsseite und Seite dialekt (Wörter, Laute, Grammatik, Regler)
+      Creator: Angenommen, wie du es vorschlägst. Offene Fragen entscheidest du selbst und schreibst sie in den Plan.
+- [x] Kapitel 2: Regler-Komponente, Wiederholungsseite und Seite dialekt (Wörter, Laute, Grammatik, Regler)
 - [ ] Kapitel 3: Stil.ts, Umformen, Wiederholungsseite, Seiten nominalstil und fachsprache
 - [ ] Kapitel 4: ZweiEbenen, Wiederholungsseite, Seite sach-und-beziehungsebene
 - [ ] Kapitel 5: Beeinflussung.ts, Wiederholungsseite, Seite manipulation-durch-sprache

@@ -1,0 +1,22 @@
+title: Das brauchst du hier
+description: Alltagssprache, Standardsprache und Bildungssprache kurz wiederholt.
+recap: deutsch/standard-und-bildungssprache
+blocks:
+  - type: text
+    text: |
+      **Standard- und Bildungssprache:** Ich kann Alltagssprache, Standardsprache und Bildungssprache unterscheiden.
+      Die Alltagssprache sprichst du mit Freunden und in der Familie. Die Standardsprache ist überall im deutschen
+      Sprachraum verständlich und hat feste Regeln. Die Bildungssprache ist die genaue, sachliche Sprache von
+      Schule und Fachtexten.
+  - type: self-test
+    question: "Welcher Satz ist am ehesten Standardsprache?"
+    options:
+      - text: Ich habe das nicht gewusst.
+        correct: true
+        info: Alle Wörter und Formen stehen so im Wörterbuch.
+      - text: Hab ich nich gewusst.
+        correct: false
+        info: "„nich“ und das fehlende „ich“ am Anfang sind Alltagssprache."
+scope: >-
+  Wiederholung: Alltagssprache für Freunde und Familie, Standardsprache mit festen Regeln und überall verständlich,
+  Bildungssprache genau und sachlich.
