@@ -22,14 +22,18 @@ export const URSACHEN = [
 export const WERTUNGEN = ["aufwertend", "neutral", "abwertend"] as const;
 
 /** Die Probe zu jedem Verbindungsnamen. */
-export const PROBEN: Record<string, string> = {
-  Synonym: "Probe Synonym: Kann das Wort das Kernwort im Satz ersetzen, ohne dass sich der Sinn ändert?",
-  Gegenwort: "Probe Gegenwort: Dreht das Wort den Sinn des Satzes um?",
-  Oberbegriff: "Probe Oberbegriff: Passt der Satz „Ein Kernwort ist ein Kandidat“?",
-  Unterbegriff: "Probe Unterbegriff: Passt der Satz „Ein Kandidat ist ein Kernwort“?",
-  Wortfamilie: "Probe Wortfamilie: Haben beide Wörter denselben Wortstamm?",
-  "keine Verbindung": "Prüfe noch einmal alle Proben: Passt wirklich keine?",
+const PROBEN: Record<string, string> = {
+  Synonym: "Probe Synonym: Kann {wort} im Satz {kern} ersetzen, ohne dass sich der Sinn ändert?",
+  Gegenwort: "Probe Gegenwort: Dreht sich der Sinn um, wenn {wort} statt {kern} im Satz steht?",
+  Oberbegriff: "Probe Oberbegriff: Ist {kern} eine Art von {wort}?",
+  Unterbegriff: "Probe Unterbegriff: Ist {wort} eine Art von {kern}?",
+  Wortfamilie: "Probe Wortfamilie: Haben {wort} und {kern} denselben Wortstamm?",
+  "keine Verbindung": "Prüfe bei {wort} noch einmal alle Proben: Passt wirklich keine?",
 };
+
+/** Die Probe zu einem Verbindungsnamen, mit den Wörtern der Aufgabe. */
+export const probe = (name: string, kern: string, wort: string): string =>
+  (PROBEN[name] ?? "").replaceAll("{kern}", `„${kern}“`).replaceAll("{wort}", wort);
 
 export interface Kandidat {
   wort: string;
@@ -115,8 +119,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
     const name = answer[i];
     if (!kandidat || passt(kandidat, name)) continue;
     if (!name) return `Bei „${kandidat.wort}“ fehlt noch der Name der Verbindung.`;
-    const probe = (PROBEN[name] ?? "").replace("Kernwort", task.netz.kern).replace("Kandidat“", `${kandidat.wort}“`);
-    return `„${kandidat.wort}“ passt so nicht. ${probe.replace("Ein Kandidat ", `Ein ${kandidat.wort} `)}`;
+    return `„${kandidat.wort}“ passt so nicht. ${probe(name, task.netz.kern, `„${kandidat.wort}“`)}`;
   }
   return undefined;
 }

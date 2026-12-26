@@ -8,6 +8,9 @@ import { eintrag, mischen, reihenfolge, zufall } from "./Zufall.ts";
 
 export const STUFEN = [1, 2, 3, 4, 5] as const;
 
+/** Eine Äußerung in Anführungszeichen; ein Gespräch, das selbst schon welche hat, bleibt, wie es ist. */
+export const zitat = (text: string): string => (text.includes("„") ? text : `„${text}“`);
+
 export interface Einordnung {
   text: string;
   stufe: number;
@@ -142,7 +145,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
       const davor = karten[answer[i - 1] as number];
       const danach = karten[answer[i] as number];
       if (davor && danach && davor.stufe > danach.stufe)
-        return `Vergleiche „${davor.text}“ und „${danach.text}“: Welche liegt näher bei „${task.links}“? ${davor.hinweis}`;
+        return `Vergleiche „${davor.text}“ und „${danach.text}“: Welche liegt näher bei „${task.links}“? Zur ersten: ${davor.hinweis}`;
     }
     return undefined;
   }
@@ -175,7 +178,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
     };
   }
   return {
-    task: `${pole} „${task.probe.text}“ Auf welche Stufe gehört die Äußerung, und welches Merkmal zeigt das: ${task.wahl.join(" / ")}`,
+    task: `${pole} ${zitat(task.probe.text)} Auf welche Stufe gehört die Äußerung, und welches Merkmal zeigt das: ${task.wahl.join(" / ")}`,
     solution: `Stufe ${task.probe.stufe}. Merkmal: ${task.probe.merkmale.join(" oder ")}`,
   };
 }

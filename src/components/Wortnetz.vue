@@ -2,7 +2,7 @@
 // Das Wortnetz: Kernwort in der Mitte, Kandidaten darum, oder der Steckbrief eines Worts. Nur die Eingabe; "Prüfen"
 // und die Rückmeldung kommen vom Explainer. Logik in Wortnetz.ts.
 import { computed, ref, useId } from "vue";
-import { BEZIEHUNGEN, generate, type Netz, PROBEN, type Steckbrief } from "./Wortnetz.ts";
+import { BEZIEHUNGEN, generate, type Netz, probe, type Steckbrief } from "./Wortnetz.ts";
 
 const props = defineProps<{
   modus: "verbinden" | "steckbrief";
@@ -26,8 +26,6 @@ function waehle(w: string): void {
   wert.value = w;
   emit("answer", w);
 }
-const probe = (p: string, kern: string) =>
-  p.replace("Kernwort", kern).replace("Kandidat“", "… “").replace("Ein Kandidat ", "Ein … ");
 </script>
 
 <template>
@@ -47,7 +45,7 @@ const probe = (p: string, kern: string) =>
       <details>
         <summary>Die Proben</summary>
         <ul>
-          <li v-for="b in BEZIEHUNGEN.slice(0, 5)" :key="b">{{ probe(PROBEN[b] ?? "", task.netz.kern) }}</li>
+          <li v-for="b in BEZIEHUNGEN.slice(0, 5)" :key="b">{{ probe(b, task.netz.kern, "das andere Wort") }}</li>
         </ul>
       </details>
     </template>

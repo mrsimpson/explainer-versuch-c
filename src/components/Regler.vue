@@ -2,7 +2,7 @@
 // Der Regler mit zwei Polen und fünf Stufen. Er ist nur die Eingabe: "Prüfen", Rückmeldung und "Neue Aufgabe" kommen
 // vom Explainer. Logik in Regler.ts.
 import { computed, ref, useId } from "vue";
-import { type Botschaft, type Einordnung, generate, type Reihe, STUFEN } from "./Regler.ts";
+import { type Botschaft, type Einordnung, generate, type Reihe, STUFEN, zitat } from "./Regler.ts";
 
 const props = defineProps<{
   modus: "einordnen" | "fassung" | "reihe";
@@ -52,7 +52,7 @@ function schiebe(von: number, um: number): void {
 <template>
   <div class="regler">
     <template v-if="task.art === 'einordnen'">
-      <p class="regler-text">„{{ task.probe.text }}“</p>
+      <p class="regler-text">{{ zitat(task.probe.text) }}</p>
     </template>
     <template v-else-if="task.art === 'fassung'">
       <p>Botschaft: {{ task.botschaft.botschaft }}</p>
