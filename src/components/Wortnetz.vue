@@ -45,7 +45,7 @@ function waehle(w: string): void {
       <details>
         <summary>Die Proben</summary>
         <ul>
-          <li v-for="b in BEZIEHUNGEN.slice(0, 5)" :key="b">{{ probe(b, task.netz.kern, "das andere Wort") }}</li>
+          <li v-for="b in BEZIEHUNGEN.slice(0, 5)" :key="b">{{ probe(b, task.netz.kern, "„…“") }}</li>
         </ul>
       </details>
     </template>

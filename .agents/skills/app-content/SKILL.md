@@ -45,7 +45,7 @@ Block; jeder Block hat `examples` mit `accepted` und `rejected` und festem `seed
 
 | Komponente | `props` | Antwort |
 |---|---|---|
-| `Regler` | `modus`, `links`, `rechts`, `mitte?`; je Modus `einordnungen` (`text`, `stufe`, `auch?`, `merkmale`, `falsch`, `hinweis`) oder `quelle: stil \| beeinflussung`; `botschaften` (`botschaft`, `ziel`, `fassungen`); `reihen` (`auftrag`, `karten`) | `einordnen`: `{stufe, merkmal}`; `fassung`: Index der Fassung; `reihe`: Indizes in neuer Reihenfolge |
+| `Regler` | `modus`, `links`, `rechts`, `stufen?` (Bedeutung der Stufen 1 bis 5, immer angeben); je Modus `einordnungen` (`text`, `stufe`, `auch?`, `merkmale`, `falsch`, `hinweis`) oder `quelle: stil \| beeinflussung`; `botschaften` (`botschaft`, `ziel`, `fassungen`); `reihen` (`auftrag`, `karten`) | `einordnen`: `{stufe, merkmal}`; `fassung`: Index der Fassung; `reihe`: Indizes in neuer Reihenfolge |
 | `Wortnetz` | `modus: verbinden` mit `netze` (`kern`, `satz`, `kandidaten`: `wort`, `beziehung`, `auch?`, `grund`); `modus: steckbrief` mit `steckbriefe` (`feld: ursache \| wertung`, `gilt` = alle vertretbaren Werte) | Liste der Verbindungsnamen; ein Wert |
 | `Umformen` | `art: auswahl \| karten`; Aufgaben aus `Stil.ts` (Verbal- und Nominalstil aus Bauplänen) | siehe `Umformen.ts` |
 | `ZweiEbenen` | `aufgaben` (Gespräche mit je drei Deutungen für Sache und Beziehung) | `{sache, beziehung}` |
@@ -79,4 +79,9 @@ gegebenenfalls `wiederholung` davor. 3. Übungen aus den Mustern oben, mit `exam
 - Jede Kategorie braucht mindestens zwei Einträge.
 - Tabellen: höchstens zwei Spalten mit kurzen Einträgen, sonst sind sie bei 360 px zu breit; eher eine Liste.
 - Die erste Übung oder Tabelle steht früh auf der Seite, nicht hinter vielen Textblöcken.
+- Jeder Regler sagt, was seine fünf Stufen bedeuten.
+- Erzeugte Sätze müssen Sinn ergeben: Jeder Bauplan in `Stil.ts` nennt seine `zeiten`.
+- Eine falsche Wahl darf nicht auch vertretbar sein (rhetorische und suggestive Frage nie gegeneinander).
+- Was eine offene Aufgabe verlangt, steht vorher in der Erklärung.
+- Kärtchen verraten die Antwort nicht (`wann: Wort A`, nicht `beschönigt`).
 - Beispiele zu Abwertung nutzen erfundene Gruppen; ein Klischee wird immer als Klischee benannt.

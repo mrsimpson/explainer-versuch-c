@@ -22,8 +22,9 @@ blocks:
         text: |
           Im **Verbalstil** stecken die Handlungen in Verben: „gelandet war“, „begrüßten“. Im **Nominalstil** stecken
           sie in Nomen: „die Landung“, „die Begrüßung“. Dabei wandern die Satzglieder. Das Subjekt „der Kühlschrank“
-          wird zum Genitiv „des Kühlschranks“. Aus „nachdem“ wird „nach“. Weil das Nomen keine Handlung mehr
-          ausdrückt, braucht der Satz ein neues, blasses Verb wie „erfolgen“.
+          wird zum Genitiv „des Kühlschranks“. Hat das Verb ein Objekt, wird dieses zum Genitiv („wir prüfen die
+          Daten“: „die Prüfung der Daten durch uns“). Aus „nachdem“ wird „nach“. Weil die Handlung jetzt im Nomen
+          steckt, braucht der Satz noch ein blasses Verb wie „erfolgen“.
       - type: table
         caption: Aus dem Nebensatz wird eine Wortgruppe
         header: [Verbalstil, Nominalstil]
@@ -47,7 +48,12 @@ blocks:
           modus: einordnen
           links: Verbalstil
           rechts: Nominalstil
-          mitte: gemischt
+          stufen:
+            - "beide Handlungen in Verben"
+            - "vor allem Verben"
+            - "gemischt: eine Handlung im Nomen, eine im Verb"
+            - "vor allem Nomen"
+            - "beide Handlungen in Nomen"
           quelle: stil
         examples:
           accepted:

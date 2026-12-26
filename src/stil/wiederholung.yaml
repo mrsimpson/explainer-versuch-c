@@ -1,4 +1,4 @@
-title: Das brauchst du hier
+title: Das brauchst du für Stil und Fach
 description: Nominalisierungen großschreiben und Bildungssprache kurz wiederholt.
 recap: [deutsch/nominalisierung-grossschreiben, deutsch/standard-und-bildungssprache]
 blocks:
@@ -9,7 +9,7 @@ blocks:
   - type: text
     text: |
       **Standard- und Bildungssprache:** Ich kann Alltagssprache, Standardsprache und Bildungssprache unterscheiden.
-      Fachsprache ist eine genaue Form der Bildungssprache: Jedes Fach hat seine eigenen Wörter.
+      Mit der Bildungssprache verwandt sind die Fachsprachen: Jedes Fach hat seine eigenen Wörter.
   - type: self-test
     question: Welche Schreibung ist richtig?
     options:
@@ -20,5 +20,5 @@ blocks:
         correct: false
         info: "Nach „das“ steht hier ein Nomen, also groß."
 scope: >-
-  Wiederholung: Verben, die als Nomen gebraucht werden, schreibt man groß (das Schwimmen, die Landung). Fachsprache
-  ist eine genaue Form der Bildungssprache.
+  Wiederholung: Verben, die als Nomen gebraucht werden, schreibt man groß (das Schwimmen, die Landung). Fächer haben
+  eigene Fachsprachen.

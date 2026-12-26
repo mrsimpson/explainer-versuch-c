@@ -42,8 +42,8 @@ export interface Props {
   modus: "einordnen" | "fassung" | "reihe";
   links: string;
   rechts: string;
-  /** Name der mittleren Stufe. */
-  mitte?: string | undefined;
+  /** Was die Stufen 1 bis 5 bedeuten. */
+  stufen?: string[] | undefined;
   einordnungen?: Einordnung[] | undefined;
   botschaften?: Botschaft[] | undefined;
   reihen?: Reihe[] | undefined;
@@ -179,7 +179,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
   }
   return {
     task: `${pole} ${zitat(task.probe.text)} Auf welche Stufe gehört die Äußerung, und welches Merkmal zeigt das: ${task.wahl.join(" / ")}`,
-    solution: `Stufe ${task.probe.stufe}. Merkmal: ${task.probe.merkmale.join(" oder ")}`,
+    solution: `Stufe ${[task.probe.stufe, ...(task.probe.auch ?? [])].sort((a, b) => a - b).join(" oder ")}. Merkmal: ${task.probe.merkmale.join(" oder ")}`,
   };
 }
 

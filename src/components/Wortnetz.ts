@@ -110,7 +110,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
   if (task.art === "steckbrief") {
     const { brief } = task;
     if (brief.feld === "ursache")
-      return `Frag dich: Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer geworden? ${brief.hinweis}`;
+      return `Frag dich: Kam das Wort von außen? Gab es die Sache vorher nicht? Ist es kürzer oder einfacher geworden? Gilt heute eine andere Form als richtig? ${brief.hinweis}`;
     return `„${brief.wort}“ und „${brief.synonym ?? ""}“ meinen dasselbe. ${brief.hinweis}`;
   }
   if (!Array.isArray(answer)) return undefined;

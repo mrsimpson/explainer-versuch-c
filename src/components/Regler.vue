@@ -8,7 +8,7 @@ const props = defineProps<{
   modus: "einordnen" | "fassung" | "reihe";
   links: string;
   rechts: string;
-  mitte?: string;
+  stufen?: string[];
   einordnungen?: Einordnung[];
   botschaften?: Botschaft[];
   reihen?: Reihe[];
@@ -84,7 +84,9 @@ function schiebe(von: number, um: number): void {
           >{{ s }}</span
         >
       </div>
-      <p v-if="mitte" class="regler-mitte">Stufe 3: {{ mitte }}</p>
+      <ol v-if="stufen" class="regler-bedeutung">
+        <li v-for="b in stufen" :key="b">{{ b }}</li>
+      </ol>
     </div>
 
     <fieldset v-if="task.art === 'einordnen'">
@@ -170,9 +172,9 @@ function schiebe(von: number, um: number): void {
   font-weight: 700;
   text-decoration: underline;
 }
-.regler-mitte {
+.regler-bedeutung {
   margin: 0.25rem 0 0;
-  text-align: center;
+  padding-left: 1.5rem;
   color: var(--page-muted);
 }
 fieldset {

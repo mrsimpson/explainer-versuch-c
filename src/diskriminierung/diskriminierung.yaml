@@ -8,10 +8,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jemand aus der 9c hat im Gang laut gelacht. Ein Mädchen aus der 9b sagt: „Die aus der 9c sind alle laut und
+          Ben aus der 9c hat im Gang laut gelacht. Ein Mädchen aus der 9b sagt: „Die aus der 9c sind alle laut und
           rücksichtslos.“ Die 9c hat 27 Kinder. Wie viele davon hat sie wohl gesehen?
 
-          Im [Kapitel Manipulation](/manipulation/beeinflussen/) hast du Verallgemeinerung und Schlagwort kennengelernt.
+          Im [Kapitel Manipulation](/manipulation/beeinflussen/) hast du die Verallgemeinerung kennengelernt.
           Hier siehst du, was sie mit Menschen machen.
       - type: single-choice
         id: probe
@@ -24,9 +24,9 @@ blocks:
           - text: Ist der Satz höflich formuliert?
             correct: false
             info: Auch höflich gesagt bliebe der Satz eine Verallgemeinerung.
-          - text: Ist der Satz lang genug?
+          - text: Hat schon einmal ein Fan Müll liegen lassen?
             correct: false
-            info: Die Länge ändert nichts an der Verallgemeinerung.
+            info: Ein Fall sagt nichts über alle Fans.
   - type: section
     id: erklaerung
     title: Vier Muster
@@ -37,8 +37,8 @@ blocks:
           zählt. Sprache tut das auf vier Arten. Die Beispiele hier nutzen erfundene Gruppen.
 
           - **Verallgemeinerung** (eine ganze Gruppe): „Alle Zorkianer sind geizig.“
-          - **Klischee** (ein festes Bild, das nicht für alle stimmt): „Fans des FC Wolkenkuckucksheim weinen bei jedem
-            Spiel.“ Das ist ein Klischee, keine Tatsache.
+          - **Klischee** (ein festes Bild, das nicht für alle stimmt): „Fans des FC Wolkenkuckucksheim sind eben
+            Heulsusen.“ Das ist ein Klischee, keine Tatsache.
           - **Abwertende Bezeichnung** (ein Wort, das herabsetzt): „Glibberlinge“ für die Zorkianer.
           - **Witz auf Kosten einer Gruppe** (er lacht über sie): „Wie zählt ein Zorkianer bis drei? Gar nicht.“
   - type: section
@@ -54,6 +54,8 @@ blocks:
         items:
           - text: "„Zorkianer lügen immer.“"
             category: Verallgemeinerung
+            alsoAccepted:
+              - { category: Klischee, reason: Es ist auch ein festes Bild von der Gruppe. }
             hint: Schau auf das Wort, das keine Ausnahme zulässt.
             reason: "„immer“ und die ganze Gruppe: Das kann niemand geprüft haben."
           - text: "„Alle Kinder der 9c stören.“"
@@ -62,6 +64,8 @@ blocks:
             reason: "„alle“ macht aus einzelnen eine ganze Klasse."
           - text: "„Typisch Wolkenkuckucksheim-Fan: verträumt und vergesslich.“"
             category: Klischee
+            alsoAccepted:
+              - { category: Verallgemeinerung, reason: "„Typisch“ spricht über alle Fans." }
             hint: Ist das ein festes Bild, das man über die Gruppe erzählt?
             reason: Ein festes Bild von Fans, das nicht für jeden stimmt.
           - text: "„Zorkianer sind doch alle kleine Rechengenies.“"
@@ -88,7 +92,7 @@ blocks:
             reason: Gelacht wird über die Fans.
       - type: text
         text: |
-          Zwei Fragen helfen dir: **Wird über einen Menschen gesprochen oder über eine Gruppe? Wird beschrieben oder
+          Drei Fragen helfen dir: **Wird über einen Menschen gesprochen oder über eine Gruppe? Wird beschrieben oder
           bewertet?** Und: **Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?** Sachlich sagst du, was
           ein bestimmter Mensch getan hat.
       - type: vue-component
@@ -101,8 +105,8 @@ blocks:
               bedeutung: Bezeichnung für die Bewohner des Planeten Zork.
               herkunft: Aus „glibberig“, erfundenes Wort.
               zeit:
-                - { wann: eigener Name, was: Zorkianer }
-                - { wann: Spottname, was: Glibberling }
+                - { wann: Wort A, was: Zorkianer }
+                - { wann: Wort B, was: Glibberling }
               feld: wertung
               gilt: [abwertend]
               synonym: Zorkianer
@@ -111,7 +115,7 @@ blocks:
               bedeutung: Bewohner des Planeten Zork, so nennen sie sich selbst.
               herkunft: Nach dem Planeten Zork, erfundenes Wort.
               zeit:
-                - { wann: eigener Name, was: Zorkianer }
+                - { wann: Wort A, was: Zorkianer }
               feld: wertung
               gilt: [neutral]
               synonym: Glibberling
@@ -120,8 +124,8 @@ blocks:
               bedeutung: Kinder, die auf dem Bolzplatz spielen.
               herkunft: Zusammensetzung mit „Gesindel“, ein altes Wort für verachtete Leute.
               zeit:
-                - { wann: nüchtern, was: Kinder vom Bolzplatz }
-                - { wann: Schimpfwort, was: Bolzplatzgesindel }
+                - { wann: Wort A, was: Kinder vom Bolzplatz }
+                - { wann: Wort B, was: Bolzplatzgesindel }
               feld: wertung
               gilt: [abwertend]
               synonym: Kinder vom Bolzplatz
@@ -138,6 +142,12 @@ blocks:
           modus: einordnen
           links: sachlich
           rechts: abwertend
+          stufen:
+            - "ein Mensch, eine Beobachtung"
+            - "ein Mensch, mit Urteil"
+            - "Urteil über einige"
+            - "Urteil über alle"
+            - "herabsetzendes Wort"
           einordnungen:
             - text: "Ben aus der 9c hat im Gang laut gelacht."
               stufe: 1
@@ -181,6 +191,12 @@ blocks:
           modus: fassung
           links: sachlich
           rechts: abwertend
+          stufen:
+            - "ein Mensch, eine Beobachtung"
+            - "ein Mensch, mit Urteil"
+            - "Urteil über einige"
+            - "Urteil über alle"
+            - "herabsetzendes Wort"
           botschaften:
             - botschaft: Beim Sportfest haben zwei Leute aus der 9c vorgedrängelt.
               ziel: 1
@@ -220,7 +236,7 @@ blocks:
           - text: Du schreibst ruhig und ohne Schimpfwort.
             kind: form
         solution: |
-          Am Dienstag hat Ben im Gang laut gerufen, während wir eine Arbeit geschrieben haben. Das hat mich gestört.
+          Am Dienstag hat Ben im Gang laut gerufen, während die 9b eine Arbeit geschrieben hat. Das hat gestört.
 scope: >-
   Diskriminierende Sprache zeigt Menschen schlechter, weil sie zu einer Gruppe gezählt werden. Muster:
   Verallgemeinerung, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe. Proben: Wird über einen Menschen

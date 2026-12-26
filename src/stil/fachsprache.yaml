@@ -21,12 +21,14 @@ blocks:
         text: |
           Eine **Fachsprache** ist die Sprache eines Fachs oder Berufs. Ihre Wörter sind **genau festgelegt**. Im Alltag
           meint „Salz“ meist das Kochsalz, in der Chemie eine ganze Gruppe von Stoffen. Deshalb hat die Fachsprache oft
-          Fachwörter, Fremdwörter und lange Zusammensetzungen.
+          Fachwörter, Fremdwörter und lange Zusammensetzungen. Ein „Lösungsmittel“ ist der Stoff, in dem sich ein anderer
+          löst, beim Salzwasser das Wasser. Fachwörter hängen zusammen: als Oberbegriff (Viereck für Quadrat) oder in
+          einer Wortfamilie (Hitze, erhitzen).
       - type: text
         text: |
           Auch der **Satzbau** ist typisch: **Passiv** („wird erhitzt“), Sätze **ohne Person** und oft **Nominalstil**
-          („das Verdampfen“). So gilt der Satz für jeden, der den Versuch macht. Für Außenstehende wirkt er aber
-          schwer. Fachsprache ist eine Form der Bildungssprache.
+          („das Verdampfen“; den kennst du von der Seite davor). So gilt der Satz für jeden, der den Versuch macht. Für Außenstehende wirkt er aber
+          schwer. Wie die Bildungssprache ist sie genau und sachlich.
   - type: section
     id: uebung
     title: Üben
@@ -55,6 +57,7 @@ blocks:
                 - {
                     wort: heiß machen,
                     beziehung: Synonym,
+                    auch: [Wortfamilie],
                     grund: "Im Satz kann man beides sagen, „erhitzen“ klingt fachlicher.",
                   }
                 - { wort: abkühlen, beziehung: Gegenwort, grund: Abkühlen dreht den Sinn um. }
@@ -105,6 +108,12 @@ blocks:
           modus: einordnen
           links: Alltagssprache
           rechts: Fachsprache
+          stufen:
+            - "reine Alltagssprache"
+            - "Alltag mit einem genauen Wort"
+            - "einige genaue Wörter, einfacher Satzbau"
+            - "vor allem Fachsprache"
+            - "Fachwörter und fachtypischer Satzbau"
           einordnungen:
             - text: "Zur Gewinnung von Kochsalz wird die Salzlösung in einer Abdampfschale erhitzt."
               stufe: 5
@@ -145,20 +154,23 @@ blocks:
           modus: einordnen
           links: Verbalstil
           rechts: Nominalstil
-          mitte: gemischt
+          stufen:
+            - "beide Handlungen in Verben"
+            - "vor allem Verben"
+            - "gemischt: eine Handlung im Nomen, eine im Verb"
+            - "vor allem Nomen"
+            - "beide Handlungen in Nomen"
           einordnungen:
-            - text: "Zur Gewinnung von Kochsalz wird die Salzlösung in einer Abdampfschale erhitzt."
-              stufe: 4
-              auch: [3]
+            - text: "Zum Trocknen wird die Schale ans Fenster gestellt."
+              stufe: 3
               merkmale:
-                - "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb."
+                - "„Zum Trocknen“ steht für einen ganzen Nebensatz mit Verb."
               falsch:
                 - "Alle Handlungen stehen in Verben."
                 - "Der Satz hat keine Nomen."
               hinweis: Welche Handlung steckt in einem Nomen, welche in einem Verb?
             - text: "Nach dem Verdampfen des Wassers bleibt ein Rückstand."
-              stufe: 4
-              auch: [3, 5]
+              stufe: 3
               merkmale:
                 - "„das Verdampfen“ ist eine Handlung als Nomen."
               falsch:
@@ -167,9 +179,9 @@ blocks:
               hinweis: Aus welchem Verb ist „Verdampfen“ gemacht?
         examples:
           accepted:
-            - { answer: { stufe: 4, merkmal: "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
+            - { answer: { stufe: 3, merkmal: "„Zum Trocknen“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
           rejected:
-            - { answer: { stufe: 1, merkmal: "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
+            - { answer: { stufe: 1, merkmal: "„Zum Trocknen“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
       - type: single-choice
         id: genau
         text: Warum haben Fächer eigene Wörter?
@@ -208,4 +220,4 @@ blocks:
 scope: >-
   Eine Fachsprache ist die Sprache eines Fachs mit genau festgelegten Wörtern (Salz in der Chemie eine Gruppe von
   Stoffen), Fachwörtern, Fremdwörtern, Zusammensetzungen; Satzbau mit Passiv, Sätzen ohne Person und Nominalstil.
-  Sie ist eine Form der Bildungssprache.
+  Wie die Bildungssprache ist sie genau und sachlich.

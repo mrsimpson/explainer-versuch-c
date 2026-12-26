@@ -1,5 +1,5 @@
-// Informieren oder beeinflussen: ein Bauplan aus einer neutralen Aussage und null bis drei Mitteln. Jedes Mittel
-// hat ein Gewicht auf dem Regler.
+// Informieren oder beeinflussen: ein Bauplan aus einer neutralen Aussage und null bis drei Mitteln. Die Stufe auf
+// dem Regler folgt der Zahl der Mittel.
 import { mischen, zufall } from "./Zufall.ts";
 
 interface Thema {
@@ -23,14 +23,14 @@ export const THEMEN: Thema[] = [
     beschoenigt: "Die Firma setzt 40 Beschäftigte frei.",
     schlagwort: "Ein Schritt in die Zukunft!",
     suggestiv: "Sie sehen doch sicher auch ein, dass es nicht anders geht?",
-    rhetorisch: "Wer könnte da noch von Stillstand sprechen?",
+    rhetorisch: "Wer will denn, dass die ganze Firma untergeht?",
   },
   {
     neutral: "Die Wirtschaft ist in diesem Jahr nicht gewachsen.",
     beschoenigt: "Die Wirtschaft verzeichnet in diesem Jahr ein Nullwachstum.",
     schlagwort: "Stabilität!",
     suggestiv: "Sie finden doch auch, dass das ein Erfolg ist?",
-    rhetorisch: "Kann man sich mehr Ruhe wünschen?",
+    rhetorisch: "Wer will sich da ernsthaft beschweren?",
   },
   {
     neutral: "Ab morgen ist die Bahnhofstraße für Autos gesperrt.",
@@ -48,13 +48,6 @@ export const NAMEN: Record<Mittel, string> = {
   verallgemeinerung: "Verallgemeinerung",
   rhetorisch: "rhetorische Frage",
   suggestiv: "suggestive Frage",
-};
-export const GEWICHT: Record<Mittel, number> = {
-  beschoenigung: 1,
-  schlagwort: 2,
-  verallgemeinerung: 2,
-  rhetorisch: 2,
-  suggestiv: 3,
 };
 export const KEIN_MITTEL = "kein Mittel: nur Angaben, die man nachprüfen kann";
 
@@ -87,13 +80,17 @@ export function beeinflussungsProbe(seed: number): Probe {
   let mittel = mischen(ALLE, next).slice(0, anzahl);
   // höchstens eine Frage je Äußerung
   if (mittel.includes("rhetorisch") && mittel.includes("suggestiv")) mittel = mittel.filter((m) => m !== "rhetorisch");
-  const summe = mittel.reduce((s, m) => s + GEWICHT[m], 0);
-  const stufe = Math.min(5, 1 + summe);
-  const auch = mittel.length === 0 ? [] : [stufe - 1, stufe + 1].filter((s) => s >= 2 && s <= 5);
+  const stufe = [1, 3, 4, 5][mittel.length] as number;
+  const auch = mittel.length === 1 && mittel[0] === "beschoenigung" ? [2] : [];
   const merkmale = mittel.length === 0 ? [KEIN_MITTEL] : mittel.map((m) => NAMEN[m]);
-  const andere = [KEIN_MITTEL, ...ALLE.map((m) => NAMEN[m])].filter((n) => !merkmale.includes(n));
+  const text = bauen(thema, mittel);
+  // Was man an diesem Satz auch vertreten könnte, wird nicht als falsche Wahl angeboten.
+  const vertretbar = [...merkmale];
+  if (mittel.includes("rhetorisch") || mittel.includes("suggestiv")) vertretbar.push(NAMEN.rhetorisch, NAMEN.suggestiv);
+  if (/\b(alle|nie|jeder)\b/i.test(text)) vertretbar.push(NAMEN.verallgemeinerung);
+  const andere = [KEIN_MITTEL, ...ALLE.map((m) => NAMEN[m])].filter((n) => !vertretbar.includes(n));
   return {
-    text: bauen(thema, mittel),
+    text,
     stufe,
     auch,
     merkmale,

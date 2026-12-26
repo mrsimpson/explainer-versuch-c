@@ -8,8 +8,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du bist zu Besuch in Berlin, München, Freiburg und Köln. Überall willst du ein Brötchen kaufen. In München
-          hörst du „Semmel“, in Freiburg „Weckle“, in Berlin „Schrippe“, in Köln „Brötchen“. Alle meinen dasselbe.
+          Sprache ändert sich mit der Zeit, und sie klingt von Ort zu Ort anders. Du kaufst in vier Städten ein
+          Brötchen: In München hörst du „Semmel“, in Freiburg „Weckle“, in Berlin „Schrippe“, in Münster (Westfalen)
+          „Brötchen“. Alle meinen dasselbe.
           Was verraten die Wörter über die Menschen, die sie benutzen?
   - type: section
     id: erklaerung
@@ -20,7 +21,8 @@ blocks:
           Ein **Dialekt** ist die Sprache einer Region mit eigenen Wörtern, Lauten und Regeln. Die
           **Standardsprache** gilt überall. Dazwischen liegt die **regionale Umgangssprache**: weitgehend
           Standardsprache mit einzelnen Merkmalen der Region. Ein Dialekt ist nicht falsch. Er hat seine eigenen
-          Regeln.
+          Regeln. Sie verrät oft, woher jemand kommt, und zeigt Nähe. Darum passt Dialekt gut unter Menschen, die ihn
+          verstehen. Wo alle dich verstehen sollen, passt die Standardsprache.
       - type: table
         caption: "Wörter: Wie heißt das Brötchen?"
         header: [Region, Wort]
@@ -29,6 +31,7 @@ blocks:
           - ["Schwaben, Baden", "Weckle, Weck"]
           - ["Berlin, Norden Brandenburgs", Schrippe]
           - [Hamburg (früher), Rundstück]
+          - [Westfalen, Brötchen]
       - type: text
         text: |
           „Rundstück“ hört man heute kaum noch. Dialektwörter können verschwinden, wenn viele lieber „Brötchen“
@@ -45,7 +48,8 @@ blocks:
           Niederdeutsch (Plattdeutsch) gilt heute als eigene Regionalsprache mit eigenen Dialekten. Die Grenze
           zwischen „maken“ und „machen“ heißt Benrather Linie. **Grammatik:** Im Süden steht vor Vornamen oft der
           Artikel („der Paul“, „die Anna“), im Norden meist nicht. Auch im Berlinischen gibt es Merkmale: „ick“
-          für „ich“, „det“ für „das“, „keene“ für „keine“.
+          für „ich“, „det“ für „das“, „keene“ für „keine“. Berlinisch ist eine Stadtsprache; hier zählt es zu den
+          Dialekten. Im Bairischen heißt „keine Lust“ etwa „koa Luscht“.
   - type: section
     id: uebung
     title: Üben
@@ -89,7 +93,12 @@ blocks:
           modus: einordnen
           links: Dialekt
           rechts: Standardsprache
-          mitte: regionale Umgangssprache
+          stufen:
+            - "nur Dialekt"
+            - "vor allem Dialekt"
+            - "regionale Umgangssprache"
+            - "fast Standard, ein Merkmal der Region"
+            - "Standardsprache"
           einordnungen:
             - text: Ick hab det ooch nich jesehn.
               stufe: 1
@@ -160,7 +169,12 @@ blocks:
           modus: fassung
           links: Dialekt
           rechts: Standardsprache
-          mitte: regionale Umgangssprache
+          stufen:
+            - "nur Dialekt"
+            - "vor allem Dialekt"
+            - "regionale Umgangssprache"
+            - "fast Standard, ein Merkmal der Region"
+            - "Standardsprache"
           botschaften:
             - botschaft: Jemand hat heute keine Zeit.
               ziel: 5
@@ -200,7 +214,12 @@ blocks:
           modus: reihe
           links: Dialekt
           rechts: Standardsprache
-          mitte: regionale Umgangssprache
+          stufen:
+            - "nur Dialekt"
+            - "vor allem Dialekt"
+            - "regionale Umgangssprache"
+            - "fast Standard, ein Merkmal der Region"
+            - "Standardsprache"
           reihen:
             - auftrag: Ordne von Dialekt (oben) nach Standardsprache (unten).
               karten:

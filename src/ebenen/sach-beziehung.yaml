@@ -18,7 +18,9 @@ blocks:
         text: |
           Auf der **Sachebene** steht, worüber gesprochen wird: Das Licht brennt. Auf der **Beziehungsebene** steht,
           wie der Sprecher zum Gegenüber steht: Ich ärgere mich über dich, du bist nachlässig. Ein Streit über das
-          Licht ist deshalb oft ein Streit über die Beziehung.
+          Licht ist deshalb oft ein Streit über die Beziehung. Der Sender schickt also mit einer Nachricht beides, und der
+          Empfänger kann mehr auf die eine oder die andere Ebene hören. Friedemann Schulz von Thun beschreibt vier Seiten
+          einer Nachricht; Sachinhalt und Beziehung sind zwei davon.
       - type: table
         caption: Signale der Beziehungsebene
         header: [Signal, Beispiel]
@@ -30,7 +32,8 @@ blocks:
       - type: text
         text: |
           Gestört ist ein Gespräch, wenn jemand auf der Sache antwortet, obwohl der andere die Beziehung meint, oder
-          umgekehrt.
+          umgekehrt. Eine Bitte oder ein Satz darüber, wie es dir geht, schont die Beziehung. Jede Äußerung hat beide
+          Ebenen; der Regler zeigt, welche im Vordergrund steht.
   - type: section
     id: uebung
     title: Üben
@@ -44,30 +47,30 @@ blocks:
               aeusserung: Du hast schon wieder das Licht angelassen.
               sache:
                 - Das Licht brennt noch.
-                - Du bist ein nachlässiger Mensch.
-                - Strom ist im Haus zu billig.
+                - Du achtest nie auf den Strom.
+                - Du sollst sofort ins Bett gehen.
               beziehung:
                 - Ich ärgere mich über dich und halte dich für nachlässig.
-                - Ich freue mich, dass du an das Licht denkst.
-                - Ich habe keine Meinung zu dir.
+                - Ich mache mir Sorgen, dass es dir nicht gut geht.
+                - Ich informiere dich nur und denke nichts über dich.
               signal: Die Wörter „schon wieder“.
-            - situation: In der Gruppenarbeit sagt Lea zu Tom und verschränkt die Arme.
+            - situation: In der Gruppenarbeit verschränkt deine Mitschülerin Lea die Arme und sagt zu Tom.
               aeusserung: Ach, du hast auch mal was gemacht.
               sache:
                 - Tom hat etwas zur Arbeit beigetragen.
-                - Tom macht nie etwas.
-                - Die Arbeit ist fertig.
+                - Tom ist sonst faul.
+                - Tom soll noch mehr machen.
               beziehung:
                 - Ich finde, dass du sonst zu wenig tust, und spotte darüber.
-                - Ich bin dankbar für deine Hilfe.
-                - Ich will einfach nur informieren.
+                - Ich lobe dich für deinen Einsatz.
+                - Ich bin angenehm überrascht.
               signal: "„auch mal“ und die verschränkten Arme."
             - situation: Am Abendbrottisch sagt jemand freundlich und lächelt.
               aeusserung: Könntest du mir bitte das Salz geben?
               sache:
                 - Das Salz steht bei dir, und ich möchte es haben.
-                - Das Essen schmeckt fade und du hast schlecht gekocht.
-                - Ich habe genug gegessen.
+                - Du hättest mir das Salz längst geben sollen.
+                - Das Essen ist fade, weil du schlecht gekocht hast.
               beziehung:
                 - Ich bitte dich höflich und achte dich.
                 - Ich befehle dir etwas.
@@ -77,8 +80,8 @@ blocks:
               aeusserung: Du da! Die Schuhe gehören nicht in die Halle.
               sache:
                 - In der Halle sind diese Schuhe nicht erlaubt.
-                - Du bist ein schlechter Spieler.
-                - Die Halle wird bald geschlossen.
+                - Du hältst dich nie an Regeln.
+                - Du hast dir neue Schuhe gekauft.
               beziehung:
                 - Ich habe die Macht, dich zu ermahnen, und tue es schroff.
                 - Ich bitte dich um einen Gefallen auf Augenhöhe.
@@ -111,7 +114,12 @@ blocks:
           modus: einordnen
           links: Sachebene
           rechts: Beziehungsebene
-          mitte: beides stark
+          stufen:
+            - "nur die Sache"
+            - "vor allem die Sache"
+            - "beides stark"
+            - "vor allem die Beziehung"
+            - "fast nur die Person"
           einordnungen:
             - text: "A: „Der Bus fährt um 7.40 Uhr.“ B: „Nein, um 7.45 Uhr, hier ist der Plan.“"
               stufe: 1
@@ -171,6 +179,12 @@ blocks:
           modus: fassung
           links: Sachebene
           rechts: Beziehungsebene
+          stufen:
+            - "nur die Sache"
+            - "vor allem die Sache"
+            - "beides stark"
+            - "vor allem die Beziehung"
+            - "fast nur die Person"
           botschaften:
             - botschaft: Das Licht in der Küche brennt noch. Die Antwort soll bei der Sache bleiben.
               ziel: 1

@@ -11,7 +11,7 @@ blocks:
           Auf einem Plakat steht: „Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?“
 
           Ein Goldfisch braucht keine Sonnenbrille. Trotzdem fühlt sich „Nein“ sofort unfreundlich an. Wie macht der
-          Satz das?
+          Satz das? Er zielt auf die Beziehungsebene: Du willst nicht als Tierquäler dastehen.
   - type: section
     id: erklaerung
     title: Vier Mittel
@@ -30,9 +30,10 @@ blocks:
           - [Beschönigung, "Wie heißt die Sache ohne das freundliche Wort?"]
           - [Suggestive Frage, "Darf ich auch anders antworten?"]
           - [Verallgemeinerung, "Gilt das wirklich für alle?"]
+          - [Rhetorische Frage, "Wird gefragt oder in Wahrheit etwas behauptet?"]
       - type: text
         text: |
-          Im Wortnetz hat jedes Wort eine **Wertung**: aufwertend (klingt besser als die Sache), neutral oder abwertend
+          Bei den Aufgaben unten siehst du eine Karte zu einem Wort. Jedes Wort hat eine **Wertung**: aufwertend (klingt besser als die Sache), neutral oder abwertend
           (klingt schlechter als die Sache). Zwei Synonyme meinen
           dasselbe und werten verschieden.
   - type: section
@@ -49,8 +50,8 @@ blocks:
               bedeutung: Ein Preis wird verändert, fast immer nach oben.
               herkunft: Zusammensetzung aus „Preis“ und „Anpassung“.
               zeit:
-                - { wann: nüchtern, was: Preiserhöhung }
-                - { wann: beschönigt, was: Preisanpassung }
+                - { wann: Wort A, was: Preiserhöhung }
+                - { wann: Wort B, was: Preisanpassung }
               feld: wertung
               gilt: [aufwertend]
               synonym: Preiserhöhung
@@ -59,8 +60,8 @@ blocks:
               bedeutung: Die Wirtschaft wächst nicht.
               herkunft: Zusammensetzung aus „null“ und „Wachstum“.
               zeit:
-                - { wann: nüchtern, was: kein Wachstum }
-                - { wann: beschönigt, was: Nullwachstum }
+                - { wann: Wort A, was: kein Wachstum }
+                - { wann: Wort B, was: Nullwachstum }
               feld: wertung
               gilt: [aufwertend]
               synonym: Stillstand
@@ -69,8 +70,8 @@ blocks:
               bedeutung: Jemanden aus der Arbeit entlassen.
               herkunft: Zusammensetzung aus „frei“ und „setzen“.
               zeit:
-                - { wann: nüchtern, was: entlassen }
-                - { wann: beschönigt, was: freisetzen }
+                - { wann: Wort A, was: entlassen }
+                - { wann: Wort B, was: freisetzen }
               feld: wertung
               gilt: [aufwertend]
               synonym: entlassen
@@ -79,8 +80,8 @@ blocks:
               bedeutung: Ein Preis steigt.
               herkunft: Zusammensetzung aus „Preis“ und „Erhöhung“.
               zeit:
-                - { wann: nüchtern, was: Preiserhöhung }
-                - { wann: beschönigt, was: Preisanpassung }
+                - { wann: Wort A, was: Preiserhöhung }
+                - { wann: Wort B, was: Preisanpassung }
               feld: wertung
               gilt: [neutral]
               synonym: Preisanpassung
@@ -89,8 +90,8 @@ blocks:
               bedeutung: Ein altes Auto.
               herkunft: Zusammensetzung aus „Schrott“ und „Karre“.
               zeit:
-                - { wann: nüchtern, was: altes Auto }
-                - { wann: salopp, was: Schrottkarre }
+                - { wann: Wort A, was: altes Auto }
+                - { wann: Wort B, was: Schrottkarre }
               feld: wertung
               gilt: [abwertend]
               synonym: altes Auto
@@ -146,6 +147,12 @@ blocks:
           modus: einordnen
           links: informieren
           rechts: beeinflussen
+          stufen:
+            - "nur nachprüfbare Angaben"
+            - "Angaben mit einem freundlichen Wort"
+            - "ein Mittel"
+            - "zwei Mittel"
+            - "drei Mittel oder mehr"
           quelle: beeinflussung
         examples:
           accepted:
@@ -184,6 +191,12 @@ blocks:
           modus: fassung
           links: informieren
           rechts: beeinflussen
+          stufen:
+            - "nur nachprüfbare Angaben"
+            - "fast nur Angaben"
+            - "ein beschönigendes oder lenkendes Wort"
+            - "deutlich lenkend"
+            - "mehrere Mittel zugleich"
           botschaften:
             - botschaft: Der Mensa-Preis steigt von 3,50 auf 4 Euro.
               ziel: 1
@@ -234,15 +247,14 @@ blocks:
         points:
           - text: "Du nennst den alten und den neuen Preis."
             source: /manipulation/beeinflussen/#erklaerung
-          - text: "Du ersetzt „Preisanpassung“ durch „Preiserhöhung“ oder „teurer“."
+          - text: "Du schreibst ohne „Preisanpassung“, dass der Kakao mehr kostet."
             source: /manipulation/beeinflussen/#erklaerung
           - text: "Du lässt die Verallgemeinerung und das Schlagwort „Zukunft“ weg oder nennst einen Grund."
             source: /manipulation/beeinflussen/#erklaerung
           - text: Du schreibst ohne Wertung.
             kind: form
         solution: |
-          Der Kakao wird ab nächster Woche teurer: Er kostet dann 1,20 statt 1 Euro. Wenn es einen Grund gibt, nenne ich
-          ihn, zum Beispiel höhere Einkaufspreise.
+          Der Kakao wird teurer: Er soll 1,20 statt 1 Euro kosten.
 scope: >-
   Mittel der Beeinflussung: Schlagwort (klingt gut ohne Begründung), beschönigendes Wort (Preisanpassung,
   Nullwachstum, freisetzen), suggestive Frage (gibt die Antwort vor), Verallgemeinerung (alle, nie, jeder weiß),

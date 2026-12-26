@@ -34,14 +34,18 @@ blocks:
         rows:
           - ["**Sprachkontakt:** Kam das Wort von außen?", "„Fenster“ (Latein), „chillen“ (Englisch)"]
           - ["**Neue Sache oder Technik:** Gab es die Sache vorher nicht?", "„Smartphone“"]
-          - ["**Sprachökonomie:** Ist es kürzer geworden?", "„Kita“, „Akku“"]
+          - ["**Sprachökonomie:** Ist es kürzer oder einfacher geworden?", "„Kita“, „Akku“"]
           - ["**Digitale Kommunikation:** Entstand es im Netz?", "„googeln“, „liken“"]
+          - ["**Wandel der Norm:** Gilt heute eine andere Form als richtig?", "„dass“ statt „daß“"]
       - type: text
         text: |
           Auch die Grammatik wandelt sich. Manche starken Verben werden schwach: Statt „buk“ sagt man heute meist
           „backte“, weil die regelmäßige Form leichter ist. Und nach „wegen“ steht in der Umgangssprache oft der Dativ
           („wegen dem Regen“), in der Standardsprache der Genitiv („wegen des Regens“). Ändert sich, was viele für
           richtig halten, spricht man vom **Wandel der Norm**.
+
+          Drei alte Formen im Märchen: „wo“ meint hier eine Zeit (heute „als“ oder „in denen“). „daß“ schreibt man seit
+          der Rechtschreibreform von 1996 „dass“. Die Dativ-Endung -e („in dem Walde“) ist fast verschwunden.
   - type: section
     id: uebung
     title: Üben
@@ -51,26 +55,34 @@ blocks:
         text: Welche Ursache steht bei diesem Wort am deutlichsten dahinter?
         criterion: Hauptursache
         categories: [Sprachkontakt, Neue Sache oder Technik, Sprachökonomie]
-        explanation: "Frage: Kam das Wort von außen, gab es die Sache vorher nicht, oder ist es kürzer geworden?"
+        explanation: "Die Wörter sind neu für dich? Frag: Kam es von außen, gab es die Sache vorher nicht, oder ist es kürzer geworden?"
         items:
-          - text: Kita
+          - text: Uni
             category: Sprachökonomie
-            hint: Vergleiche mit dem langen Wort dahinter.
-            reason: "„Kita“ ist aus „Kindertagesstätte“ gekürzt."
-          - text: chillen
+            hint: Gibt es eine längere Form dazu?
+            reason: "„Uni“ ist aus „Universität“ gekürzt."
+          - text: Azubi
+            category: Sprachökonomie
+            hint: Gibt es eine längere Form dazu?
+            reason: "„Azubi“ ist aus „Auszubildende“ gekürzt."
+          - text: cringe
             category: Sprachkontakt
             hint: Aus welcher Sprache klingt das Wort?
-            reason: Es kommt vom englischen „to chill“.
-          - text: Smartphone
+            reason: "Es kommt aus dem Englischen."
+          - text: Sushi
+            category: Sprachkontakt
+            hint: Woher kennt man das Essen?
+            reason: "Das Wort kam mit dem Gericht aus dem Japanischen."
+          - text: Ladesäule
             category: Neue Sache oder Technik
-            hint: Gab es das Gerät vor dreißig Jahren schon?
-            reason: Ein neues Gerät braucht einen Namen.
+            hint: Wofür braucht man sie, und seit wann?
+            reason: "Mit den Elektroautos kam eine neue Sache, die einen Namen brauchte."
+          - text: E-Roller
+            category: Neue Sache oder Technik
+            hint: Gab es das Fahrzeug früher?
+            reason: "Ein neues Fahrzeug braucht einen Namen."
             alsoAccepted:
-              - { category: Sprachkontakt, reason: Das Wort wurde aus dem Englischen übernommen. }
-          - text: Akku
-            category: Sprachökonomie
-            hint: Vergleiche mit dem langen Wort dahinter.
-            reason: "„Akku“ ist aus „Akkumulator“ gekürzt."
+              - { category: Sprachökonomie, reason: Das „E“ kürzt „Elektro“ ab. }
       - type: vue-component
         id: steckbrief
         component: Wortnetz
@@ -86,7 +98,7 @@ blocks:
                 - { wann: heute, was: Fenster }
               feld: ursache
               gilt: [Sprachkontakt]
-              hinweis: Schau auf die Herkunft in der ersten Station der Zeitleiste.
+              hinweis: Aus welcher Sprache stammt die erste Form in der Zeitleiste?
             - wort: Smartphone
               bedeutung: Mobiltelefon mit vielen Funktionen eines Computers.
               herkunft: "Aus englisch „smartphone“, zu „smart“ (klug) und „phone“ (Telefon)."
@@ -110,7 +122,7 @@ blocks:
               bedeutung: Im Internet mit einer Suchmaschine suchen.
               herkunft: "Abgeleitet vom Namen der Suchmaschine „Google“."
               zeit:
-                - { wann: früher, was: nachschlagen }
+                - { wann: vorher sagte man, was: nachschlagen }
                 - { wann: heute, was: googeln }
               feld: ursache
               gilt: [digitale Kommunikation, neue Sache oder Technik]
@@ -122,8 +134,8 @@ blocks:
                 - { wann: früher, was: sie buk }
                 - { wann: heute, was: sie backte }
               feld: ursache
-              gilt: [Wandel der Norm]
-              hinweis: Es geht nicht um ein neues Ding, sondern um die Form, die als normal gilt.
+              gilt: [Wandel der Norm, Sprachökonomie]
+              hinweis: Die regelmäßige Form ist einfacher und gilt heute als normal.
         examples:
           accepted:
             - { answer: Sprachkontakt, seed: 1 }
@@ -183,20 +195,19 @@ blocks:
       - type: open-task
         id: vergleich
         task: |
-          Vergleiche den Anfang des Märchens oben mit heutiger Sprache. Nenne drei Unterschiede und begründe jeden in
-          einem Satz.
+          Im Märchen vom Anfang stehen „wo das Wünschen noch geholfen hat“, „daß die Sonne“ und „in dem Walde“. Schreib
+          zu jeder der drei Stellen, was man heute sagt oder schreibt, und begründe es in einem Satz.
         points:
-          - text: "Du nennst „wo“ als Zeitwort und schreibst, was man heute eher sagt („als“ oder „in denen“)."
-            source: /wandel/sprachwandel/#einstieg
-          - text: "Du nennst „daß“ und erklärst, dass sich die Schreibregel geändert hat."
+          - text: "Zu „wo“: Du schreibst, dass hier eine Zeit gemeint ist und man heute „als“ oder „in denen“ sagt."
             source: /wandel/sprachwandel/#erklaerung
-          - text: "Du nennst die Dativ-Endung in „Walde“ oder „Schlosse“."
-            source: /wandel/sprachwandel/#uebung
-          - text: Du begründest jeden Unterschied mit einer Ursache oder Regel, nicht nur mit „klingt alt“.
-            kind: form
+          - text: "Zu „daß“: Du schreibst „dass“ und nennst die geänderte Schreibregel."
+            source: /wandel/sprachwandel/#erklaerung
+          - text: "Zu „in dem Walde“: Du schreibst „in dem Wald“ und nennst die weggefallene Dativ-Endung -e."
+            source: /wandel/sprachwandel/#erklaerung
         solution: |
-          „wo das Wünschen noch geholfen hat“: Heute würde man eher „als“ oder „in denen“ schreiben. „daß“ schreibt man seit der Rechtschreibreform „dass“, das ist eine geänderte
-          Schreibnorm. „in dem Walde“ heißt heute „in dem Wald“, die alte Dativ-Endung -e ist weggefallen.
+          „wo das Wünschen noch geholfen hat“: Hier ist eine Zeit gemeint, heute sagt man eher „als“ oder „in denen“.
+          „daß“ schreibt man seit der Rechtschreibreform „dass“, die Schreibnorm hat sich geändert. „in dem Walde“ heißt
+          heute „in dem Wald“, die alte Dativ-Endung -e ist weggefallen.
 scope: >-
   Sprache wandelt sich, weil Menschen sie benutzen. Ursachen: Sprachkontakt (Fenster aus lateinisch fenestra, chillen
   aus englisch to chill), neue Sachen und Technik (Smartphone), Sprachökonomie (Kita, Akku), digitale Kommunikation

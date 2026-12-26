@@ -22,7 +22,7 @@ export const wrong = (task: Task): Answer =>
 
 export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
-  const weg = erklaerung(task.plan, task.zeit);
+  const weg = erklaerung(task.plan, task.zeit, task.richtung);
   if (task.art === "karten")
     return `${task.richtung === "nominal" ? "Im Nominalstil steht „erfolgte“ an zweiter Stelle, und der Genitiv folgt direkt auf sein Nomen." : "Im Nebensatz steht das Verb am Ende, danach folgt sofort das Verb des Hauptsatzes."} ${weg}`;
   const fehler = typeof answer === "number" ? task.optionen[answer]?.fehler : undefined;
@@ -42,7 +42,7 @@ export function describe(task: Task, _props: Props, _lang: string): { task: stri
       : `Ordne die Karten: ${task.folge.map((i) => task.karten[i]).join(" | ")}`;
   return {
     task: `Forme in den ${stil} um: „${task.quelle}“ ${angebot}`,
-    solution: `„${satz(task.karten)}“ ${erklaerung(task.plan, task.zeit)}`,
+    solution: `„${satz(task.karten)}“ ${erklaerung(task.plan, task.zeit, task.richtung)}`,
   };
 }
 

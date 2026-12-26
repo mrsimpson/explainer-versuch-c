@@ -30,6 +30,8 @@ export interface Bauplan {
   /** Die Handlung des Hauptsatzes als Nomen mit Urheber. */
   hauptNomen: string;
   hauptVerb: string;
+  /** Die Zeitverhältnisse, mit denen der Satz Sinn ergibt. */
+  zeiten: Zeit[];
 }
 
 export const BAUPLAENE: Bauplan[] = [
@@ -43,6 +45,7 @@ export const BAUPLAENE: Bauplan[] = [
     haupt: "begrüßten ihn die Möwen",
     hauptNomen: "die Begrüßung durch die Möwen",
     hauptVerb: "begrüßen",
+    zeiten: ["nach", "weil"],
   },
   {
     paar: "ankommen",
@@ -54,6 +57,7 @@ export const BAUPLAENE: Bauplan[] = [
     haupt: "reinigte das Team die Wagen",
     hauptNomen: "die Reinigung der Wagen durch das Team",
     hauptVerb: "reinigen",
+    zeiten: ["nach", "weil"],
   },
   {
     paar: "starten",
@@ -65,6 +69,7 @@ export const BAUPLAENE: Bauplan[] = [
     haupt: "prüfte die Zentrale alle Daten",
     hauptNomen: "die Prüfung aller Daten durch die Zentrale",
     hauptVerb: "prüfen",
+    zeiten: ["nach", "vor", "waehrend", "weil"],
   },
   {
     paar: "beginnen",
@@ -76,6 +81,7 @@ export const BAUPLAENE: Bauplan[] = [
     haupt: "schlossen die Ordner die Türen",
     hauptNomen: "die Schließung der Türen durch die Ordner",
     hauptVerb: "schließen",
+    zeiten: ["nach", "vor", "weil"],
   },
   {
     paar: "ankommen",
@@ -87,17 +93,19 @@ export const BAUPLAENE: Bauplan[] = [
     haupt: "befragten sie die Reporter",
     hauptNomen: "die Befragung durch die Reporter",
     hauptVerb: "befragen",
+    zeiten: ["nach", "weil"],
   },
   {
     paar: "landen",
-    subjekt: "das Raumschiff",
-    imGenitiv: "des Raumschiffs",
-    zusatz: "auf dem Planeten Zork",
+    subjekt: "das Flugzeug",
+    imGenitiv: "des Flugzeugs",
+    zusatz: "auf der Wiese",
     praeteritum: "landete",
     plusquam: "gelandet war",
-    haupt: "bewunderten es die Zorkianer",
-    hauptNomen: "die Bewunderung durch die Zorkianer",
+    haupt: "bewunderten es die Kinder",
+    hauptNomen: "die Bewunderung durch die Kinder",
     hauptVerb: "bewundern",
+    zeiten: ["nach", "vor", "waehrend", "weil"],
   },
 ];
 
@@ -156,9 +164,11 @@ export const gemischterSatz = (plan: Bauplan, zeit: Zeit): string =>
   satz([`${nominalKopf(plan, zeit)} ${plan.imGenitiv} ${plan.zusatz}`, plan.haupt]);
 
 /** Die Erklärung: welches Verb zu welchem Nomen wurde und wohin das Subjekt gewandert ist. */
-export function erklaerung(plan: Bauplan, zeit: Zeit): string {
+export function erklaerung(plan: Bauplan, zeit: Zeit, richtung: "nominal" | "verbal" = "nominal"): string {
   const paar = paarVon(plan);
   const artikel = paar.genus === "m" ? "der" : "die";
+  if (richtung === "verbal")
+    return `Aus „${artikel} ${paar.nomen} ${plan.imGenitiv}“ wird „${plan.subjekt} ${plan.praeteritum}“: Das Nomen „${paar.nomen}“ wird wieder zum Verb „${paar.verb}“, aus dem Genitiv wird das Subjekt. „${gross(PRAEPOSITION[zeit])}“ entspricht „${KONJUNKTION[zeit]}“.`;
   return `Aus „${plan.subjekt} ${plan.praeteritum}“ wird „${artikel} ${paar.nomen} ${plan.imGenitiv}“: Das Verb „${paar.verb}“ wird zum Nomen „${paar.nomen}“, das Subjekt steht jetzt im Genitiv. „${gross(KONJUNKTION[zeit])}“ entspricht „${PRAEPOSITION[zeit]}“.`;
 }
 
@@ -187,7 +197,7 @@ const ANDERE: Record<Zeit, Zeit> = { nach: "vor", vor: "nach", waehrend: "nach",
 export function umformAufgabe(seed: number, art: "auswahl" | "karten"): Task {
   const next = zufall(seed);
   const plan = BAUPLAENE[(seed - 1) % BAUPLAENE.length] as Bauplan;
-  const zeit = ZEITEN[(seed - 1 + Math.floor((seed - 1) / BAUPLAENE.length)) % ZEITEN.length] as Zeit;
+  const zeit = plan.zeiten[Math.floor((seed - 1) / BAUPLAENE.length) % plan.zeiten.length] as Zeit;
   const richtung = next() < 0.5 ? "nominal" : "verbal";
   const quelle = richtung === "nominal" ? verbalSatz(plan, zeit) : nominalSatz(plan, zeit);
   const ziel = richtung === "nominal" ? nominalSatz : verbalSatz;
@@ -238,14 +248,14 @@ export const STILMERKMALE = [
 export function stilProbe(seed: number): Stilprobe {
   const next = zufall(seed);
   const plan = BAUPLAENE[Math.floor(next() * BAUPLAENE.length)] as Bauplan;
-  const zeit = ZEITEN[Math.floor(next() * ZEITEN.length)] as Zeit;
+  const zeit = plan.zeiten[Math.floor(next() * plan.zeiten.length)] as Zeit;
   const art = (seed - 1) % 3;
   const text = [verbalSatz, gemischterSatz, nominalSatz][art]?.(plan, zeit) ?? "";
   const merkmal = STILMERKMALE[art] as string;
   return {
     text,
     stufe: [1, 3, 5][art] as number,
-    auch: [[2], [2, 4], [4]][art] as number[],
+    auch: [],
     merkmale: [merkmal],
     falsch: STILMERKMALE.filter((m) => m !== merkmal),
     hinweis: "Suche die beiden Handlungen. Stecken sie in Verben oder in Nomen?",

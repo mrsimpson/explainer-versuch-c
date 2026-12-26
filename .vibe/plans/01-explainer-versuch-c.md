@@ -100,6 +100,38 @@ Niederdeutsch gilt als eigene Regionalsprache (in der App so gesagt).
 
 Ungeprüft: Dialektsätze sind aus belegten Einzelformen gebaut, nicht von Sprechern gelesen.
 
+### Zweite Stufe: Prüfungen (drei Unteragenten, nur mit dem Prüfauftrag)
+
+Die drei Aufgaben stehen unter „Code“. `lernapps plan done` hakt sie nicht ab, weil der Plan schon in „Commit“ steht
+und dort als Nächstes die Selbsteinschätzung käme; erledigt sind alle drei.
+
+**Musterseite (Learner Check), behoben:** fünfte Ursache fehlte in der Tabelle; „daß“, „wo“ und Dativ-e wurden in der
+offenen Aufgabe verlangt, aber nirgends erklärt; Aufgabe und Punkte unklar („Zeitwort“); „backte“ ließ
+Sprachökonomie nicht gelten; Hinweis nannte nur drei Fragen; Zuordnen wiederholte die Tabelle (jetzt neue Wörter).
+
+**Ganze App (Whole-app Check), behoben:** Regler ohne erklärte Stufen (jetzt an jedem Regler, auch in der Lösung alle
+gültigen Stufen); Rückmeldung beim Umformen in den Verbalstil verkehrt herum; kaputtes Deutsch in den Proben;
+Wiederholungsseiten hießen alle gleich; Zorkianer vor ihrer Einführung; Köln/Westfalen, „wann Dialekt passt“ und
+Bairisch nicht eingeführt; Wortnetz, rhetorische Frage, Lösungsmittel, Oberbegriff nicht erklärt; „Zwei Fragen“ vor
+drei; Ben nicht eingeführt; wenige Übergänge.
+
+**Fach (Subject Check), behoben:** „Ein Fremdwort“ → „Einem Fremdwort“; falscher Satz zu Nomen und „erfolgen“; Genitiv
+bei transitiven Verben ergänzt; Fachsprache und Bildungssprache vorsichtiger; unsinnige erzeugte Sätze; rhetorische
+und suggestive Frage als gegenseitige Falle; Einordnungen, die auch passen, gelten jetzt; Kärtchen verrieten die
+Antwort; absurde Ablenker bei den zwei Ebenen; „gemischt“-Satz auf Stufe 4; Schulz von Thun genannt; Musterlösung
+mit erfundenem Datum. Das Grimm-Zitat stimmt laut Prüfer im Wortlaut mit Wikisource überein (Zeichensetzung leicht
+anders).
+
+**Nicht umgesetzt:**
+- Steigende Schwierigkeit über die Kapitel und eine Wirkungsanalyse an einem längeren echten Text: neue Aufgaben, die
+  einen eigenen Ausbauschritt brauchen.
+- Echte Gruppen statt erfundener in Kapitel 6: Vorgabe des Auftrags.
+- Absurde falsche Merkmale in vielen Regler-Aufgaben, offensichtliche Fassungen, „wann passt Dialekt“, Karten beim
+  Umformen verraten sich durch Kommas und Großschreibung: nur zum Teil oder nicht geändert.
+- Wenige verschiedene Aufgaben in mehreren Übungen.
+- „Worum geht es?“, „Aufgabe Nr.“, die Kennungen als Linktext auf Wiederholungsseiten, der Schluss ohne Abschlussseite:
+  kommen von der Laufzeit.
+
 ## Explore
 
 <!--
@@ -248,7 +280,10 @@ Skizzen: `.vibe/sketches/skizzen.md`.
 - [x] Kapitel 4: ZweiEbenen, Wiederholungsseite, Seite sach-und-beziehungsebene
 - [x] Kapitel 5: Beeinflussung.ts, Wiederholungsseite, Seite manipulation-durch-sprache
 - [x] Kapitel 6: Seite diskriminierende-sprache
-<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
+- [ ] Zweite Stufe: Learner Check der Musterseite sprachwandel durch einen eigenen Unteragenten; Befunde beheben und unter Notes notieren
+- [ ] Zweite Stufe: Whole-app Check durch einen eigenen Unteragenten; Befunde beheben und unter Notes notieren
+- [ ] Zweite Stufe: Subject Check aller Seiten durch einen eigenen Unteragenten; Befunde beheben und unter Notes notieren
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
