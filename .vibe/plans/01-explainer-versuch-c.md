@@ -245,7 +245,7 @@ Skizzen: `.vibe/sketches/skizzen.md`.
       Creator: Angenommen, wie du es vorschlägst. Offene Fragen entscheidest du selbst und schreibst sie in den Plan.
 - [x] Kapitel 2: Regler-Komponente, Wiederholungsseite und Seite dialekt (Wörter, Laute, Grammatik, Regler)
 - [x] Kapitel 3: Stil.ts, Umformen, Wiederholungsseite, Seiten nominalstil und fachsprache
-- [ ] Kapitel 4: ZweiEbenen, Wiederholungsseite, Seite sach-und-beziehungsebene
+- [x] Kapitel 4: ZweiEbenen, Wiederholungsseite, Seite sach-und-beziehungsebene
 - [ ] Kapitel 5: Beeinflussung.ts, Wiederholungsseite, Seite manipulation-durch-sprache
 - [ ] Kapitel 6: Seite diskriminierende-sprache
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->

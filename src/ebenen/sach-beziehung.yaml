@@ -1,0 +1,236 @@
+title: Sachebene und Beziehungsebene
+description: Jede Äußerung sagt etwas über eine Sache und über die Beziehung zwischen zwei Menschen.
+competencies: [sach-und-beziehungsebene]
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Licht
+    blocks:
+      - type: text
+        text: |
+          Abends in der Küche. Ein Elternteil sagt: „Du hast schon wieder das Licht angelassen.“ Die Antwort: „Ist ja
+          gut, reg dich nicht auf!“ Dabei ging es doch nur um eine Lampe. Oder?
+  - type: section
+    id: erklaerung
+    title: Zwei Ebenen in einem Satz
+    blocks:
+      - type: text
+        text: |
+          Auf der **Sachebene** steht, worüber gesprochen wird: Das Licht brennt. Auf der **Beziehungsebene** steht,
+          wie der Sprecher zum Gegenüber steht: Ich ärgere mich über dich, du bist nachlässig. Ein Streit über das
+          Licht ist deshalb oft ein Streit über die Beziehung.
+      - type: table
+        caption: Signale der Beziehungsebene
+        header: [Signal, Beispiel]
+        rows:
+          - [Wörter wie „schon wieder“ oder „immer“, „Du kommst immer zu spät.“]
+          - [Anrede, "„Du da!“ statt „Jonas, kurz?“"]
+          - [Ton, "laut, spöttisch, freundlich"]
+          - [Körpersprache, "verschränkte Arme, Augenrollen, Lächeln"]
+      - type: text
+        text: |
+          Gestört ist ein Gespräch, wenn jemand auf der Sache antwortet, obwohl der andere die Beziehung meint, oder
+          umgekehrt.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: ebenen
+        component: ZweiEbenen
+        props:
+          aufgaben:
+            - situation: Ein Elternteil kommt am Abend in die Küche.
+              aeusserung: Du hast schon wieder das Licht angelassen.
+              sache:
+                - Das Licht brennt noch.
+                - Du bist ein nachlässiger Mensch.
+                - Strom ist im Haus zu billig.
+              beziehung:
+                - Ich ärgere mich über dich und halte dich für nachlässig.
+                - Ich freue mich, dass du an das Licht denkst.
+                - Ich habe keine Meinung zu dir.
+              signal: Die Wörter „schon wieder“.
+            - situation: In der Gruppenarbeit sagt Lea zu Tom und verschränkt die Arme.
+              aeusserung: Ach, du hast auch mal was gemacht.
+              sache:
+                - Tom hat etwas zur Arbeit beigetragen.
+                - Tom macht nie etwas.
+                - Die Arbeit ist fertig.
+              beziehung:
+                - Ich finde, dass du sonst zu wenig tust, und spotte darüber.
+                - Ich bin dankbar für deine Hilfe.
+                - Ich will einfach nur informieren.
+              signal: "„auch mal“ und die verschränkten Arme."
+            - situation: Am Abendbrottisch sagt jemand freundlich und lächelt.
+              aeusserung: Könntest du mir bitte das Salz geben?
+              sache:
+                - Das Salz steht bei dir, und ich möchte es haben.
+                - Das Essen schmeckt fade und du hast schlecht gekocht.
+                - Ich habe genug gegessen.
+              beziehung:
+                - Ich bitte dich höflich und achte dich.
+                - Ich befehle dir etwas.
+                - Ich bin beleidigt.
+              signal: "„Könntest du … bitte“, freundlicher Ton und das Lächeln."
+            - situation: Der Trainer ruft quer durch die Halle und zeigt auf einen Spieler.
+              aeusserung: Du da! Die Schuhe gehören nicht in die Halle.
+              sache:
+                - In der Halle sind diese Schuhe nicht erlaubt.
+                - Du bist ein schlechter Spieler.
+                - Die Halle wird bald geschlossen.
+              beziehung:
+                - Ich habe die Macht, dich zu ermahnen, und tue es schroff.
+                - Ich bitte dich um einen Gefallen auf Augenhöhe.
+                - Ich freue mich, dich zu sehen.
+              signal: "Die Anrede „Du da!“, das Rufen und der Fingerzeig."
+        examples:
+          accepted:
+            - { answer: { sache: 0, beziehung: 0 }, seed: 1 }
+          rejected:
+            - { answer: { sache: 1, beziehung: 1 }, seed: 1 }
+            - { answer: { sache: 0, beziehung: 1 }, seed: 1 }
+      - type: single-choice
+        id: signal
+        text: "„Du kommst immer zu spät.“ Welches Wort trägt die Beziehungsebene am deutlichsten?"
+        explanation: "„immer“ verallgemeinert: Aus einem Mal wird ein Urteil über den Menschen."
+        options:
+          - text: immer
+            correct: true
+            info: Das Wort macht aus der Sache eine Kritik an der Person.
+          - text: kommst
+            correct: false
+            info: Das Verb beschreibt nur die Handlung.
+          - text: spät
+            correct: false
+            info: "„spät“ beschreibt die Uhrzeit, also die Sache."
+      - type: vue-component
+        id: streit
+        component: Regler
+        props:
+          modus: einordnen
+          links: Sachebene
+          rechts: Beziehungsebene
+          mitte: beides stark
+          einordnungen:
+            - text: "A: „Der Bus fährt um 7.40 Uhr.“ B: „Nein, um 7.45 Uhr, hier ist der Plan.“"
+              stufe: 1
+              auch: [2]
+              merkmale: ["Beide streiten nur über eine Uhrzeit, die man nachschauen kann."]
+              falsch:
+                - "Beide beschimpfen sich als Person."
+                - "„schon wieder“ zeigt Ärger."
+              hinweis: Kann man den Streit mit einem Fahrplan beenden?
+            - text: "A: „Nie hörst du mir zu!“ B: „Du redest ja auch immer nur von dir!“"
+              stufe: 5
+              auch: [4]
+              merkmale: ["Verallgemeinerungen wie „nie“ und „immer“ greifen die Person an."]
+              falsch:
+                - "Es geht nur um Zahlen und Fakten."
+                - "Beide prüfen eine Angabe."
+              hinweis: Wird über eine Sache oder über die andere Person gesprochen?
+            - text: "A: „Das Fenster ist offen.“ B: „Dann mach es doch selbst zu, ich bin nicht dein Diener!“"
+              stufe: 4
+              auch: [3]
+              merkmale: ["B hört einen Befehl und antwortet auf die Beziehung."]
+              falsch:
+                - "B prüft, ob das Fenster wirklich offen ist."
+                - "B redet nur über das Wetter."
+              hinweis: A spricht über das Fenster. Worauf antwortet B?
+            - text: "A: „Ich glaube, die Aufgabe hat zwei Lösungen.“ B: „Stimmt, bei x gleich 3 auch.“"
+              stufe: 1
+              auch: [2]
+              merkmale: ["Beide sprechen ruhig über die Aufgabe."]
+              falsch:
+                - "B spottet über A."
+                - "Beide streiten darüber, wer klüger ist."
+              hinweis: Gibt es ein Wort, das die andere Person bewertet?
+            - text: "A: „Schön, dass du endlich auch mal mitmachst.“ B: „Sag doch gleich, dass du mich faul findest.“"
+              stufe: 5
+              auch: [4]
+              merkmale: ["„endlich auch mal“ ist Spott über die Person."]
+              falsch:
+                - "Es geht nur um die Aufgabe."
+                - "A lobt B ohne Hintergedanken."
+              hinweis: Was sagt A über B, ohne es offen zu sagen?
+        examples:
+          accepted:
+            - {
+                answer: { stufe: 1, merkmal: "Beide streiten nur über eine Uhrzeit, die man nachschauen kann." },
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer: { stufe: 5, merkmal: "Beide streiten nur über eine Uhrzeit, die man nachschauen kann." },
+                seed: 1,
+              }
+      - type: vue-component
+        id: umformulieren
+        component: Regler
+        props:
+          modus: fassung
+          links: Sachebene
+          rechts: Beziehungsebene
+          botschaften:
+            - botschaft: Das Licht in der Küche brennt noch. Die Antwort soll bei der Sache bleiben.
+              ziel: 1
+              fassungen:
+                - {
+                    text: "In der Küche brennt noch Licht. Machst du es aus?",
+                    stufe: 1,
+                    hinweis: "Nur die Sache und eine Bitte.",
+                  }
+                - {
+                    text: "Du hast schon wieder das Licht angelassen.",
+                    stufe: 4,
+                    hinweis: "„schon wieder“ bewertet die Person.",
+                  }
+                - {
+                    text: "Kannst du nicht einmal an etwas denken?",
+                    stufe: 5,
+                    hinweis: "Hier geht es nur noch um die Person.",
+                  }
+            - botschaft: Das Referat muss bis Freitag fertig sein.
+              ziel: 1
+              fassungen:
+                - {
+                    text: "Bis Freitag brauchen wir das Referat. Wer übernimmt welchen Teil?",
+                    stufe: 1,
+                    hinweis: "Nur die Sache.",
+                  }
+                - {
+                    text: "Du trödelst schon wieder, und wir sind bis Freitag nicht fertig.",
+                    stufe: 4,
+                    hinweis: "Ein Vorwurf mit „schon wieder“.",
+                  }
+                - { text: "Mit dir kann man einfach nicht arbeiten.", stufe: 5, hinweis: "Ein Urteil über die Person." }
+        examples:
+          accepted:
+            - { answer: 0, seed: 1 }
+          rejected:
+            - { answer: 2, seed: 1 }
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: entschaerfen
+        task: |
+          Schreibe den Satz so um, dass die Sache bleibt und die Beziehung nicht leidet: „Du lässt immer deine Sachen
+          überall liegen!“ Erkläre in einem Satz, was du geändert hast.
+        points:
+          - text: "Du nennst die Sache, nämlich dass Sachen herumliegen."
+            source: /ebenen/sach-beziehung/#erklaerung
+          - text: "Du lässt Wörter wie „immer“ weg."
+            source: /ebenen/sach-beziehung/#erklaerung
+          - text: Du formulierst eine Bitte oder sagst, wie es dir dabei geht.
+            source: /ebenen/sach-beziehung/#uebung
+          - text: Du schreibst höflich und ohne Vorwurf.
+            kind: form
+        solution: |
+          Im Flur liegen noch deine Schuhe und deine Jacke. Räumst du sie bitte weg? Ich habe das „immer“ gestrichen
+          und eine Bitte daraus gemacht.
+scope: >-
+  Jede Äußerung hat eine Sachebene (worüber man spricht) und eine Beziehungsebene (wie man zum Gegenüber steht).
+  Signale der Beziehungsebene: Wörter wie schon wieder, immer, nie; Anrede; Ton; Körpersprache. Ein Gespräch ist
+  gestört, wenn die Ebenen aneinander vorbeigehen. Umformulieren: Sache nennen, Verallgemeinerung weglassen, bitten.

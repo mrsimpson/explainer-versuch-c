@@ -1,0 +1,21 @@
+title: Das brauchst du hier
+description: Sender, Nachricht und Empfänger kurz wiederholt.
+recap: deutsch/kommunikationsmodell
+blocks:
+  - type: text
+    text: |
+      **Kommunikationsmodell:** Ich kann mit einem einfachen Kommunikationsmodell (Sender, Nachricht, Empfänger)
+      erklären, wie Missverständnisse entstehen. Der Sender meint etwas und sagt es. Der Empfänger hört die Nachricht
+      und deutet sie. Deutet er sie anders, als sie gemeint war, entsteht ein Missverständnis.
+  - type: self-test
+    question: Wo entsteht ein Missverständnis?
+    options:
+      - text: Wenn der Empfänger die Nachricht anders deutet, als sie gemeint war.
+        correct: true
+        info: Gemeint und verstanden passen dann nicht zusammen.
+      - text: Wenn der Sender leise spricht.
+        correct: false
+        info: Dann versteht man vielleicht nichts, deutet aber nichts falsch.
+scope: >-
+  Wiederholung: Sender, Nachricht, Empfänger. Ein Missverständnis entsteht, wenn der Empfänger die Nachricht anders
+  deutet, als sie gemeint war.
