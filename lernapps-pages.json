@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wandel/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/erbwort-lehnwort-fremdwort",
+        "deutsch/bedeutungswandel"
+      ]
+    },
+    {
+      "path": "wandel/sprachwandel/",
+      "title": "Warum Sprache sich ändert",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "dialekt/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "dialekt/dialekt/",
+      "title": "Dialekt und Standardsprache",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "stil/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nominalisierung-grossschreiben",
+        "deutsch/standard-und-bildungssprache"
+      ]
+    },
+    {
+      "path": "stil/nominalstil/",
+      "title": "Nominalstil und Verbalstil",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/fachsprache/",
+      "title": "Fachsprache",
+      "competencies": [
+        "fachsprache"
+      ]
+    },
+    {
+      "path": "ebenen/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kommunikationsmodell"
+    },
+    {
+      "path": "ebenen/sach-beziehung/",
+      "title": "Sachebene und Beziehungsebene",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "manipulation/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nachricht-und-kommentar",
+        "deutsch/rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "manipulation/beeinflussen/",
+      "title": "Informieren oder beeinflussen?",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "diskriminierung/diskriminierung/",
+      "title": "Wenn Sprache Menschen abwertet",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    }
+  ]
+}
