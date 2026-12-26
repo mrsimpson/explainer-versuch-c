@@ -1,0 +1,250 @@
+title: Informieren oder beeinflussen?
+description: Schlagwörter, beschönigende Wörter, suggestive Fragen und Verallgemeinerungen erkennen und entschärfen.
+competencies: [manipulation-durch-sprache]
+blocks:
+  - type: section
+    id: einstieg
+    title: Goldfische ohne Sonnenbrille
+    blocks:
+      - type: text
+        text: |
+          Auf einem Plakat steht: „Wollen Sie wirklich, dass Ihre Goldfische weiter ohne Sonnenbrille leben?“
+
+          Ein Goldfisch braucht keine Sonnenbrille. Trotzdem fühlt sich „Nein“ sofort unfreundlich an. Wie macht der
+          Satz das?
+  - type: section
+    id: erklaerung
+    title: Vier Mittel
+    blocks:
+      - type: text
+        text: |
+          Die Frage gibt die Antwort vor: Das ist eine **suggestive Frage**. Ein **beschönigendes Wort** (Euphemismus)
+          klingt freundlicher als die Sache: „Preisanpassung“ statt Preiserhöhung. Ein **Schlagwort** klingt gut oder
+          schlecht, ohne etwas zu begründen: „Freiheit“, „Zukunft“, „Chaos“. Eine **Verallgemeinerung** behauptet etwas
+          für alle: „alle“, „nie“, „jeder weiß“. Auch eine rhetorische Frage kann drängen.
+      - type: table
+        caption: So entlarvst du ein Mittel
+        header: [Mittel, Frage]
+        rows:
+          - [Schlagwort, "Wird ein Grund genannt, oder klingt es nur gut?"]
+          - [Beschönigung, "Wie heißt die Sache ohne das freundliche Wort?"]
+          - [Suggestive Frage, "Darf ich auch anders antworten?"]
+          - [Verallgemeinerung, "Gilt das wirklich für alle?"]
+      - type: text
+        text: |
+          Im Wortnetz hat jedes Wort eine **Wertung**: aufwertend (klingt besser als die Sache), neutral oder abwertend
+          (klingt schlechter als die Sache). Zwei Synonyme meinen
+          dasselbe und werten verschieden.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: wertung
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          steckbriefe:
+            - wort: Preisanpassung
+              bedeutung: Ein Preis wird verändert, fast immer nach oben.
+              herkunft: Zusammensetzung aus „Preis“ und „Anpassung“.
+              zeit:
+                - { wann: nüchtern, was: Preiserhöhung }
+                - { wann: beschönigt, was: Preisanpassung }
+              feld: wertung
+              gilt: [aufwertend]
+              synonym: Preiserhöhung
+              hinweis: "„Anpassung“ klingt harmlos, als wäre nichts teurer geworden."
+            - wort: Nullwachstum
+              bedeutung: Die Wirtschaft wächst nicht.
+              herkunft: Zusammensetzung aus „null“ und „Wachstum“.
+              zeit:
+                - { wann: nüchtern, was: kein Wachstum }
+                - { wann: beschönigt, was: Nullwachstum }
+              feld: wertung
+              gilt: [aufwertend]
+              synonym: Stillstand
+              hinweis: "Im Wort steckt „Wachstum“, obwohl nichts wächst."
+            - wort: freisetzen
+              bedeutung: Jemanden aus der Arbeit entlassen.
+              herkunft: Zusammensetzung aus „frei“ und „setzen“.
+              zeit:
+                - { wann: nüchtern, was: entlassen }
+                - { wann: beschönigt, was: freisetzen }
+              feld: wertung
+              gilt: [aufwertend]
+              synonym: entlassen
+              hinweis: "„frei“ klingt nach Freiheit, obwohl jemand die Arbeit verliert."
+            - wort: Preiserhöhung
+              bedeutung: Ein Preis steigt.
+              herkunft: Zusammensetzung aus „Preis“ und „Erhöhung“.
+              zeit:
+                - { wann: nüchtern, was: Preiserhöhung }
+                - { wann: beschönigt, was: Preisanpassung }
+              feld: wertung
+              gilt: [neutral]
+              synonym: Preisanpassung
+              hinweis: "„Erhöhung“ sagt genau, was passiert, ohne zu loben oder zu klagen."
+            - wort: Schrottkarre
+              bedeutung: Ein altes Auto.
+              herkunft: Zusammensetzung aus „Schrott“ und „Karre“.
+              zeit:
+                - { wann: nüchtern, was: altes Auto }
+                - { wann: salopp, was: Schrottkarre }
+              feld: wertung
+              gilt: [abwertend]
+              synonym: altes Auto
+              hinweis: "„Schrott“ ist Abfall. Das Wort macht das Auto schlecht."
+        examples:
+          accepted:
+            - { answer: aufwertend, seed: 1 }
+          rejected:
+            - { answer: neutral, seed: 1 }
+      - type: categorization
+        id: mittel
+        text: Welches Mittel steckt vor allem in der Äußerung?
+        criterion: Hauptmittel
+        categories: [Schlagwort, Suggestive Frage, Verallgemeinerung, Beschönigendes Wort]
+        explanation: Frag, ob ein Grund genannt wird, ob du anders antworten darfst, ob es für alle gilt und wie die Sache ohne das schöne Wort heißt.
+        items:
+          - text: "„Jeder weiß, dass Montage schlecht sind.“"
+            category: Verallgemeinerung
+            hint: Für wen soll der Satz gelten?
+            reason: "„Jeder weiß“ behauptet Einigkeit, die niemand geprüft hat."
+          - text: "„Sie wollen doch auch saubere Straßen, oder?“"
+            category: Suggestive Frage
+            hint: Könntest du leicht mit „Nein“ antworten?
+            reason: Die Frage legt das „Ja“ schon in den Mund.
+          - text: "„Zukunft! Fortschritt! Jetzt!“"
+            category: Schlagwort
+            hint: Wird irgendetwas begründet?
+            reason: Die Wörter klingen gut, sagen aber nicht, was sich ändert.
+          - text: "„Wir müssen Beschäftigte freisetzen.“"
+            category: Beschönigendes Wort
+            hint: Was passiert den Beschäftigten wirklich?
+            reason: "„freisetzen“ klingt freundlicher als „entlassen“."
+          - text: "„Nie hört hier jemand zu.“"
+            category: Verallgemeinerung
+            hint: Für wie viele Fälle soll der Satz gelten?
+            reason: "„nie“ macht aus einzelnen Fällen eine Regel."
+          - text: "„Du willst deine Freunde doch nicht im Stich lassen?“"
+            category: Suggestive Frage
+            hint: Könntest du leicht anders antworten?
+            reason: Wer „doch“ sagt, lässt „Nein“ wie Verrat wirken.
+          - text: "„Schluss mit dem Chaos!“"
+            category: Schlagwort
+            hint: Erfährst du, was genau nicht in Ordnung ist?
+            reason: "„Chaos“ klingt schlimm, sagt aber nicht, was das Problem ist."
+          - text: "„Die Klasse bekommt eine Lernzeitoptimierung: eine Stunde mehr.“"
+            category: Beschönigendes Wort
+            hint: Was bedeutet das lange Wort im Klartext?
+            reason: "„Optimierung“ klingt nach Verbesserung, gemeint ist mehr Unterricht."
+      - type: vue-component
+        id: regler-mittel
+        component: Regler
+        props:
+          modus: einordnen
+          links: informieren
+          rechts: beeinflussen
+          quelle: beeinflussung
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmal: "kein Mittel: nur Angaben, die man nachprüfen kann" }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, merkmal: "kein Mittel: nur Angaben, die man nachprüfen kann" }, seed: 1 }
+      - type: multiple-choice
+        id: text-untersuchen
+        text: Welche Sätze im Aushang beeinflussen, statt nur zu informieren?
+        material:
+          - type: quote
+            text: |
+              (1) Am Samstag findet im Hof ein Flohmarkt statt. (2) Alle echten Nachbarn kommen natürlich. (3) Die Stände
+              öffnen um 10 Uhr. (4) Sie lieben Ihr Viertel doch auch, oder?
+            origin: { author: Erfundener Aushang }
+            source: eigener Text
+            licence: CC0-1.0
+        explanation: "Satz 2 verallgemeinert und grenzt aus, Satz 4 ist eine suggestive Frage. Sätze 1 und 3 sind Angaben, die man prüfen kann."
+        options:
+          - text: Satz 1
+            correct: false
+            info: Ort und Tag kann man nachprüfen.
+          - text: Satz 2
+            correct: true
+            info: "„Alle echten Nachbarn“ setzt unter Druck: Wer nicht kommt, gilt als kein echter Nachbar."
+          - text: Satz 3
+            correct: false
+            info: Die Uhrzeit ist eine Angabe.
+          - text: Satz 4
+            correct: true
+            info: Die Frage gibt das „Ja“ vor.
+      - type: vue-component
+        id: regler-fassung
+        component: Regler
+        props:
+          modus: fassung
+          links: informieren
+          rechts: beeinflussen
+          botschaften:
+            - botschaft: Der Mensa-Preis steigt von 3,50 auf 4 Euro.
+              ziel: 1
+              fassungen:
+                - { text: "Das Essen kostet ab März 4 statt 3,50 Euro.", stufe: 1, hinweis: "Nur Angaben." }
+                - {
+                    text: "Ab März gibt es eine kleine Preisanpassung in der Mensa.",
+                    stufe: 3,
+                    hinweis: "„Preisanpassung“ beschönigt.",
+                  }
+                - {
+                    text: "Wer will schon schlechtes Essen? Darum: 4 Euro für unsere Zukunft!",
+                    stufe: 5,
+                    hinweis: "Rhetorische Frage und Schlagwort.",
+                  }
+            - botschaft: Der Sportplatz wird umgebaut und ist im Sommer gesperrt.
+              ziel: 1
+              fassungen:
+                - {
+                    text: "Von Juli bis August ist der Sportplatz wegen Umbau gesperrt.",
+                    stufe: 1,
+                    hinweis: "Nur Angaben.",
+                  }
+                - {
+                    text: "Der Sportplatz wird im Sommer für euch noch schöner gemacht.",
+                    stufe: 3,
+                    hinweis: "Die Sperrung wird verschwiegen und beschönigt.",
+                  }
+                - {
+                    text: "Alle wissen, dass nur Faulpelze gegen den Umbau sind!",
+                    stufe: 5,
+                    hinweis: "Verallgemeinerung und Abwertung.",
+                  }
+        examples:
+          accepted:
+            - { answer: 0, seed: 1 }
+          rejected:
+            - { answer: 2, seed: 1 }
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: informierend
+        task: |
+          Schreibe informierend: „Jeder vernünftige Mensch will doch, dass unsere Schule endlich in die Zukunft geht,
+          deshalb brauchen wir eine kleine Preisanpassung beim Kakao!“ Der Kakao soll 1,20 statt 1 Euro kosten.
+        points:
+          - text: "Du nennst den alten und den neuen Preis."
+            source: /manipulation/beeinflussen/#erklaerung
+          - text: "Du ersetzt „Preisanpassung“ durch „Preiserhöhung“ oder „teurer“."
+            source: /manipulation/beeinflussen/#erklaerung
+          - text: "Du lässt die Verallgemeinerung und das Schlagwort „Zukunft“ weg oder nennst einen Grund."
+            source: /manipulation/beeinflussen/#erklaerung
+          - text: Du schreibst ohne Wertung.
+            kind: form
+        solution: |
+          Der Kakao wird ab nächster Woche teurer: Er kostet dann 1,20 statt 1 Euro. Wenn es einen Grund gibt, nenne ich
+          ihn, zum Beispiel höhere Einkaufspreise.
+scope: >-
+  Mittel der Beeinflussung: Schlagwort (klingt gut ohne Begründung), beschönigendes Wort (Preisanpassung,
+  Nullwachstum, freisetzen), suggestive Frage (gibt die Antwort vor), Verallgemeinerung (alle, nie, jeder weiß),
+  rhetorische Frage. Wertung eines Worts: aufwertend, neutral, abwertend. Umschreiben: Angaben nennen, Wertung
+  weglassen.

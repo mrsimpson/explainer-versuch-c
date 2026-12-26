@@ -1,0 +1,26 @@
+title: Das brauchst du hier
+description: Nachricht und Kommentar sowie rhetorische Figuren kurz wiederholt.
+recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+blocks:
+  - type: text
+    text: |
+      **Nachricht und Kommentar:** Ich kann Nachricht und Kommentar unterscheiden und erkennen, wo ein Text
+      informiert und wo er wertet. Eine Nachricht berichtet, was geschehen ist. Ein Kommentar sagt, was jemand davon
+      hält.
+  - type: text
+    text: |
+      **Rhetorische Figuren:** Ich kann rhetorische Figuren wie Anapher, Alliteration, Klimax, Antithese und
+      rhetorische Frage erkennen und ihre Wirkung erklären. Eine rhetorische Frage erwartet keine Antwort, weil sie
+      schon feststeht. Eine Klimax steigert, eine Antithese stellt Gegensätze gegenüber.
+  - type: self-test
+    question: Welcher Satz wertet und berichtet nicht nur?
+    options:
+      - text: Endlich sperrt die Stadt die laute Straße.
+        correct: true
+        info: "„Endlich“ und „laut“ sagen, was jemand davon hält."
+      - text: Die Stadt sperrt die Straße ab Montag.
+        correct: false
+        info: Hier stehen nur Angaben, die man prüfen kann.
+scope: >-
+  Wiederholung: Eine Nachricht informiert, ein Kommentar wertet. Rhetorische Frage, Klimax und Antithese verstärken
+  eine Aussage.
