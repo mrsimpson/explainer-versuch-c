@@ -1,0 +1,24 @@
+title: Das brauchst du hier
+description: Nominalisierungen großschreiben und Bildungssprache kurz wiederholt.
+recap: [deutsch/nominalisierung-grossschreiben, deutsch/standard-und-bildungssprache]
+blocks:
+  - type: text
+    text: |
+      **Großschreibung von Nominalisierungen:** Ich kann Verben und Adjektive, die als Nomen gebraucht werden,
+      erkennen und großschreiben. Aus „landen“ wird „die Landung“ oder „das Landen“.
+  - type: text
+    text: |
+      **Standard- und Bildungssprache:** Ich kann Alltagssprache, Standardsprache und Bildungssprache unterscheiden.
+      Fachsprache ist eine genaue Form der Bildungssprache: Jedes Fach hat seine eigenen Wörter.
+  - type: self-test
+    question: Welche Schreibung ist richtig?
+    options:
+      - text: Das Schwimmen macht Spaß.
+        correct: true
+        info: "Mit Artikel wird „Schwimmen“ zum Nomen und großgeschrieben."
+      - text: Das schwimmen macht Spaß.
+        correct: false
+        info: "Nach „das“ steht hier ein Nomen, also groß."
+scope: >-
+  Wiederholung: Verben, die als Nomen gebraucht werden, schreibt man groß (das Schwimmen, die Landung). Fachsprache
+  ist eine genaue Form der Bildungssprache.

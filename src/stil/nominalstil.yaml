@@ -1,0 +1,120 @@
+title: Nominalstil und Verbalstil
+description: Sätze in beiden Stilen erkennen und umformen.
+competencies: [nominalstil-und-verbalstil]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zweimal dasselbe
+    blocks:
+      - type: text
+        text: |
+          „Nachdem der Kühlschrank auf dem Dach gelandet war, begrüßten ihn die Möwen.“
+
+          „Nach der Landung des Kühlschranks auf dem Dach erfolgte die Begrüßung durch die Möwen.“
+
+          Beide Sätze melden dasselbe. Welcher klingt nach Erzählung, welcher nach einem Amtsbericht? Und woran liegt
+          das?
+  - type: section
+    id: erklaerung
+    title: Wo die Handlung steckt
+    blocks:
+      - type: text
+        text: |
+          Im **Verbalstil** stecken die Handlungen in Verben: „gelandet war“, „begrüßten“. Im **Nominalstil** stecken
+          sie in Nomen: „die Landung“, „die Begrüßung“. Dabei wandern die Satzglieder. Das Subjekt „der Kühlschrank“
+          wird zum Genitiv „des Kühlschranks“. Aus „nachdem“ wird „nach“. Weil das Nomen keine Handlung mehr
+          ausdrückt, braucht der Satz ein neues, blasses Verb wie „erfolgen“.
+      - type: table
+        caption: Aus dem Nebensatz wird eine Wortgruppe
+        header: [Verbalstil, Nominalstil]
+        rows:
+          - ["nachdem …", "nach + Dativ"]
+          - ["bevor …", "vor + Dativ"]
+          - ["während …", "während + Genitiv"]
+          - ["weil …", "wegen + Genitiv"]
+      - type: text
+        text: |
+          Der Nominalstil ist kurz und genau. Er passt in Überschriften, Berichte und Gesetze. In langen Ketten wird er
+          aber schwer zu lesen, und oft bleibt offen, wer etwas tut.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: stil-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          links: Verbalstil
+          rechts: Nominalstil
+          mitte: gemischt
+          quelle: stil
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmal: Beide Handlungen stecken in Verben. }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 5, merkmal: Beide Handlungen stecken in Verben. }, seed: 1 }
+      - type: vue-component
+        id: umformen-wahl
+        component: Umformen
+        props:
+          art: auswahl
+        examples:
+          accepted:
+            - { answer: 2, seed: 1 }
+          rejected:
+            - { answer: 0, seed: 1 }
+      - type: single-choice
+        id: schaden
+        text: In welchem Fall schadet der Nominalstil am meisten?
+        explanation: "Wer etwas tun soll, muss schnell erkennen, wer was tut. Lange Nomenketten verstecken das."
+        options:
+          - text: In der Anleitung für jüngere Kinder zum Aufbau eines Zelts.
+            correct: true
+            info: Die Kinder müssen wissen, wer wann was tut. Verben sagen das klar.
+          - text: In einer Überschrift in der Zeitung.
+            correct: false
+            info: Dort ist Kürze erwünscht.
+          - text: In einem Inhaltsverzeichnis.
+            correct: false
+            info: Dort stehen ohnehin meist Nomen.
+      - type: vue-component
+        id: umformen-karten
+        component: Umformen
+        props:
+          art: karten
+        examples:
+          accepted:
+            - { answer: [0, 1, 2, 3], seed: 1 }
+          rejected:
+            - { answer: [2, 3, 0, 1], seed: 1 }
+      - type: true-false
+        id: genitiv
+        text: "In „Nach der Ankunft des Zuges“ steht „des Zuges“ im Genitiv."
+        answer: true
+        explanation: "Aus dem Subjekt „der Zug“ ist ein Genitiv geworden, der sagt, wessen Ankunft es ist."
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: meldung
+        task: |
+          Schreibe die Meldung so um, dass sie ein Kind gut versteht: „Wegen der Sperrung der Turnhalle erfolgt die
+          Verlegung des Trainings in die Aula.“ Nenne dann einen Vorteil des Nominalstils.
+        points:
+          - text: "Du schreibst einen Satz mit Verben, zum Beispiel mit „weil“ und „gesperrt“."
+            source: /stil/nominalstil/#erklaerung
+          - text: "Du machst klar, was passiert: Das Training findet in der Aula statt."
+            source: /stil/nominalstil/#erklaerung
+          - text: "Du nennst einen Vorteil des Nominalstils, etwa Kürze."
+            source: /stil/nominalstil/#erklaerung
+          - text: Du schreibst vollständige, kurze Sätze.
+            kind: form
+        solution: |
+          Weil die Turnhalle gesperrt ist, findet das Training in der Aula statt. Der Nominalstil ist dafür kürzer und
+          passt gut auf ein Schild.
+scope: >-
+  Im Verbalstil tragen Verben die Handlung, im Nominalstil Nomen. Beim Umformen wird das Subjekt zum Genitiv,
+  nachdem wird nach (Dativ), bevor wird vor (Dativ), während wird während (Genitiv), weil wird wegen (Genitiv); der
+  Nominalsatz braucht ein Verb wie erfolgen. Nominalstil ist kurz und genau, in langen Ketten schwer zu lesen.

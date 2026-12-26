@@ -1,0 +1,211 @@
+title: Fachsprache
+description: Merkmale einer Fachsprache in Wortschatz und Satzbau.
+competencies: [fachsprache]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze über Suppe und Salz
+    blocks:
+      - type: text
+        text: |
+          Zu Hause: „Ich mach das Salzwasser heiß, bis das Wasser weg ist.“
+
+          Im Chemiebuch: „Die Salzlösung wird erhitzt, bis das Lösungsmittel vollständig verdampft ist.“
+
+          Wer macht hier etwas? Im zweiten Satz steht es nicht. Woran erkennst du noch, dass er aus einem Fach kommt?
+  - type: section
+    id: erklaerung
+    title: Wortschatz und Satzbau
+    blocks:
+      - type: text
+        text: |
+          Eine **Fachsprache** ist die Sprache eines Fachs oder Berufs. Ihre Wörter sind **genau festgelegt**. Im Alltag
+          meint „Salz“ meist das Kochsalz, in der Chemie eine ganze Gruppe von Stoffen. Deshalb hat die Fachsprache oft
+          Fachwörter, Fremdwörter und lange Zusammensetzungen.
+      - type: text
+        text: |
+          Auch der **Satzbau** ist typisch: **Passiv** („wird erhitzt“), Sätze **ohne Person** und oft **Nominalstil**
+          („das Verdampfen“). So gilt der Satz für jeden, der den Versuch macht. Für Außenstehende wirkt er aber
+          schwer. Fachsprache ist eine Form der Bildungssprache.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          netze:
+            - kern: addieren
+              satz: "„Zuerst addieren wir die beiden Zahlen.“"
+              kandidaten:
+                - {
+                    wort: zusammenzählen,
+                    beziehung: Synonym,
+                    grund: "„zusammenzählen“ kann „addieren“ im Satz ersetzen.",
+                  }
+                - { wort: subtrahieren, beziehung: Gegenwort, grund: "Abziehen dreht den Sinn um." }
+                - { wort: rechnen, beziehung: Oberbegriff, grund: "Addieren ist eine Art zu rechnen." }
+                - { wort: Addition, beziehung: Wortfamilie, grund: Beide Wörter haben denselben Stamm. }
+                - { wort: messen, beziehung: keine Verbindung, grund: Messen ist eine andere Tätigkeit. }
+            - kern: erhitzen
+              satz: "„Wir erhitzen die Lösung.“"
+              kandidaten:
+                - {
+                    wort: heiß machen,
+                    beziehung: Synonym,
+                    grund: "Im Satz kann man beides sagen, „erhitzen“ klingt fachlicher.",
+                  }
+                - { wort: abkühlen, beziehung: Gegenwort, grund: Abkühlen dreht den Sinn um. }
+                - { wort: Hitze, beziehung: Wortfamilie, grund: Beide Wörter haben denselben Stamm. }
+                - { wort: filtrieren, beziehung: keine Verbindung, grund: Filtrieren trennt Stoffe durch einen Filter. }
+            - kern: Quadrat
+              satz: "„Das Quadrat hat vier gleich lange Seiten.“"
+              kandidaten:
+                - { wort: Viereck, beziehung: Oberbegriff, grund: Ein Quadrat ist ein Viereck. }
+                - { wort: quadratisch, beziehung: Wortfamilie, grund: Beide Wörter haben denselben Stamm. }
+                - { wort: Dreieck, beziehung: keine Verbindung, grund: Ein Quadrat ist kein Dreieck. }
+        examples:
+          accepted:
+            - { answer: [Synonym, Gegenwort, Oberbegriff, Wortfamilie, keine Verbindung], seed: 1 }
+          rejected:
+            - { answer: [Gegenwort, Synonym, Oberbegriff, Wortfamilie, keine Verbindung], seed: 1 }
+      - type: categorization
+        id: merkmale
+        text: Gehört das Merkmal zum Wortschatz oder zum Satzbau? Und was ist keines von beiden?
+        criterion: Ebene des Merkmals
+        categories: [Wortschatz, Satzbau, Kein Merkmal von Fachsprache]
+        explanation: Fachsprache zeigt sich in den Wörtern und in der Art, wie Sätze gebaut sind.
+        items:
+          - text: "„Lösungsmittel“"
+            category: Wortschatz
+            hint: Geht es um ein einzelnes Wort oder um den ganzen Satz?
+            reason: Ein genau festgelegter Fachausdruck, zusammengesetzt aus zwei Wörtern.
+          - text: "„wird erhitzt“"
+            category: Satzbau
+            hint: Wer tut etwas? Und wie ist das Verb gebaut?
+            reason: Das Passiv lässt die handelnde Person weg.
+          - text: "„Photosynthese“"
+            category: Wortschatz
+            hint: Geht es um ein einzelnes Wort oder um den ganzen Satz?
+            reason: Ein Fachwort aus der Biologie.
+          - text: "„Boah, ist das heiß!“"
+            category: Kein Merkmal von Fachsprache
+            hint: Würde das so im Schulbuch stehen?
+            reason: Ein Ausruf aus der Alltagssprache.
+          - text: "„Nach dem Verdampfen des Wassers …“"
+            category: Satzbau
+            hint: Achte auf den Bau der ganzen Wortgruppe.
+            reason: Nominalstil statt Nebensatz.
+      - type: vue-component
+        id: regler-fach
+        component: Regler
+        props:
+          modus: einordnen
+          links: Alltagssprache
+          rechts: Fachsprache
+          einordnungen:
+            - text: "Zur Gewinnung von Kochsalz wird die Salzlösung in einer Abdampfschale erhitzt."
+              stufe: 5
+              auch: [4]
+              merkmale:
+                - "Fachausdruck „Abdampfschale“ und Passiv ohne Person."
+              falsch:
+                - "Ein Ausruf und Wörter wie „total“."
+                - "Alles klingt wie beim Plaudern."
+              hinweis: Suche nach genau festgelegten Wörtern und nach dem Passiv.
+            - text: "Ich mach das Salzwasser heiß, bis alles weg ist."
+              stufe: 1
+              auch: [2]
+              merkmale:
+                - "Alltagswörter und eine Person, die etwas tut („ich mach“)."
+              falsch:
+                - "Lauter Fremdwörter."
+                - "Passiv ohne Person."
+              hinweis: Wer tut hier etwas, und welche Wörter benutzt die Person?
+            - text: "Wir erwärmen die Lösung, bis das Wasser verdampft ist."
+              stufe: 3
+              auch: [2, 4]
+              merkmale:
+                - "Einige genaue Wörter wie „Lösung“ und „verdampft“, aber mit Person und Verben."
+              falsch:
+                - "Nur Fachwörter und lange Zusammensetzungen."
+                - "Kein einziges genaues Wort."
+              hinweis: Manche Wörter sind genau, der Satzbau ist einfach.
+        examples:
+          accepted:
+            - { answer: { stufe: 5, merkmal: "Fachausdruck „Abdampfschale“ und Passiv ohne Person." }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 1, merkmal: "Fachausdruck „Abdampfschale“ und Passiv ohne Person." }, seed: 1 }
+      - type: vue-component
+        id: regler-stil
+        component: Regler
+        props:
+          modus: einordnen
+          links: Verbalstil
+          rechts: Nominalstil
+          mitte: gemischt
+          einordnungen:
+            - text: "Zur Gewinnung von Kochsalz wird die Salzlösung in einer Abdampfschale erhitzt."
+              stufe: 4
+              auch: [3]
+              merkmale:
+                - "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb."
+              falsch:
+                - "Alle Handlungen stehen in Verben."
+                - "Der Satz hat keine Nomen."
+              hinweis: Welche Handlung steckt in einem Nomen, welche in einem Verb?
+            - text: "Nach dem Verdampfen des Wassers bleibt ein Rückstand."
+              stufe: 4
+              auch: [3, 5]
+              merkmale:
+                - "„das Verdampfen“ ist eine Handlung als Nomen."
+              falsch:
+                - "Alle Handlungen stehen in Verben."
+                - "Es gibt keine Handlung im Satz."
+              hinweis: Aus welchem Verb ist „Verdampfen“ gemacht?
+        examples:
+          accepted:
+            - { answer: { stufe: 4, merkmal: "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 1, merkmal: "„Zur Gewinnung“ steht für einen ganzen Nebensatz mit Verb." }, seed: 1 }
+      - type: single-choice
+        id: genau
+        text: Warum haben Fächer eigene Wörter?
+        explanation: Ein Fachwort ist genau festgelegt. So meinen alle im Fach dasselbe.
+        options:
+          - text: Damit alle im Fach genau dasselbe meinen.
+            correct: true
+            info: Eine feste Bedeutung verhindert Missverständnisse.
+          - text: Damit die Sätze länger werden.
+            correct: false
+            info: Fachwörter machen Sätze oft sogar kürzer.
+          - text: Weil es keine deutschen Wörter gäbe.
+            correct: false
+            info: Oft gibt es ein Alltagswort, aber es ist nicht genau genug.
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: erklaeren
+        task: |
+          Erkläre einem Kind aus Klasse 5 diesen Satz: „Die Salzlösung wird erhitzt, bis das Lösungsmittel vollständig
+          verdampft ist.“ Schreibe zwei bis drei Sätze in Alltagssprache.
+        points:
+          - text: "Du sagst, dass man das Salzwasser heiß macht."
+            source: /stil/fachsprache/#einstieg
+          - text: "Du erklärst „Lösungsmittel“ als das Wasser."
+            source: /stil/fachsprache/#erklaerung
+          - text: "Du sagst, was am Ende übrig bleibt oder wann man aufhört."
+            source: /stil/fachsprache/#einstieg
+          - text: Du nennst, wer etwas tut, statt Passiv zu verwenden.
+            kind: form
+        solution: |
+          Du machst Salzwasser auf dem Herd heiß. Das Wasser wird dabei zu Dampf und geht weg. Wenn alles weg ist,
+          bleibt das Salz übrig.
+scope: >-
+  Eine Fachsprache ist die Sprache eines Fachs mit genau festgelegten Wörtern (Salz in der Chemie eine Gruppe von
+  Stoffen), Fachwörtern, Fremdwörtern, Zusammensetzungen; Satzbau mit Passiv, Sätzen ohne Person und Nominalstil.
+  Sie ist eine Form der Bildungssprache.
