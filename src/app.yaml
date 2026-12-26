@@ -1,10 +1,20 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/sprache
+title: Sprache und Wirkung
+intro: |
+  Warum reden wir so verschieden, und was macht das mit den anderen? Sprache ändert sich mit der Zeit, sie klingt
+  nach einer Region oder nach einem Fach, sie sagt etwas darüber, wie Menschen zueinander stehen. Sie kann
+  informieren, lenken und verletzen. Hier ordnest du ein, formst um und begründest, wie ein Satz wirkt.
 languages: [de]
-chapters: [thema]
+chapters: [wandel]
+scope:
+  text: >-
+    Die App zeigt, wie Sprache sich wandelt, nach Region und Fach unterscheidet und wirkt: Gründe für Sprachwandel,
+    Dialekt und Standardsprache, Verbalstil, Nominalstil und Fachsprache, Sachebene und Beziehungsebene,
+    Beeinflussung durch Sprache und diskriminierender Sprachgebrauch.
+  out:
+    - Erbwort, Lehnwort, Fremdwort und Bedeutungswandel einzelner Wörter
+    - rhetorische Figuren an sich
+    - Werbung als Textsorte
+    - Falschmeldungen und die Prüfung von Quellen

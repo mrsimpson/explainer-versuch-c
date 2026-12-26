@@ -1,0 +1,25 @@
+title: Das brauchst du hier
+description: Erbwort, Lehnwort, Fremdwort und Bedeutungswandel kurz wiederholt.
+recap: [deutsch/erbwort-lehnwort-fremdwort, deutsch/bedeutungswandel]
+blocks:
+  - type: text
+    text: |
+      **Erbwort, Lehnwort, Fremdwort:** Ich kann Erbwörter, Lehnwörter und Fremdwörter unterscheiden und Wörter aus
+      anderen Sprachen erkennen. Ein Erbwort gehört seit jeher zum Deutschen (Haus). Ein Lehnwort kam aus einer
+      anderen Sprache und hat sich angepasst (Fenster). Ein Fremdwort sieht man die Herkunft noch an (Smartphone).
+  - type: text
+    text: |
+      **Bedeutungswandel:** Ich kann an Beispielen zeigen, wie sich die Bedeutung von Wörtern im Lauf der Zeit
+      verändert hat. „Maus“ meint heute auch ein Gerät am Computer.
+  - type: self-test
+    question: Welches Wort ist ein Fremdwort, dem man die Herkunft noch ansieht?
+    options:
+      - text: Smartphone
+        correct: true
+        info: Schreibung und Aussprache zeigen noch das Englische.
+      - text: Fenster
+        correct: false
+        info: Fenster kam aus dem Lateinischen, hat sich aber längst angepasst. Es ist ein Lehnwort.
+scope: >-
+  Wiederholung: Ein Erbwort gehört seit jeher zum Deutschen, ein Lehnwort wurde übernommen und angepasst, ein
+  Fremdwort zeigt seine Herkunft noch. Wörter können ihre Bedeutung im Lauf der Zeit ändern.
