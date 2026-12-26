@@ -6,6 +6,7 @@
     "init": true
   },
   "devDependencies": {
+    "@lernapps/app-templates": "0.46.0",
     "@lernapps/tooling": "^0.27.3"
   }
 }
