@@ -1,0 +1,229 @@
+title: Wenn Sprache Menschen abwertet
+description: Verallgemeinerung, Klischee, abwertende Bezeichnung und Witz auf Kosten einer Gruppe erkennen und vermeiden.
+competencies: [diskriminierende-sprache]
+blocks:
+  - type: section
+    id: einstieg
+    title: „Die aus der 9c sind alle …“
+    blocks:
+      - type: text
+        text: |
+          Jemand aus der 9c hat im Gang laut gelacht. Ein Mädchen aus der 9b sagt: „Die aus der 9c sind alle laut und
+          rücksichtslos.“ Die 9c hat 27 Kinder. Wie viele davon hat sie wohl gesehen?
+
+          Im [Kapitel Manipulation](/manipulation/beeinflussen/) hast du Verallgemeinerung und Schlagwort kennengelernt.
+          Hier siehst du, was sie mit Menschen machen.
+  - type: section
+    id: erklaerung
+    title: Vier Muster
+    blocks:
+      - type: text
+        text: |
+          **Diskriminieren** heißt, Menschen schlechter zu behandeln oder darzustellen, weil man sie zu einer Gruppe
+          zählt. Sprache tut das auf vier Arten. Die Beispiele hier nutzen erfundene Gruppen.
+      - type: text
+        text: |
+          - **Verallgemeinerung** (eine ganze Gruppe): „Alle Zorkianer sind geizig.“
+          - **Klischee** (ein festes Bild, das nicht für alle stimmt): „Fans des FC Wolkenkuckucksheim weinen bei jedem
+            Spiel.“ Das ist ein Klischee, keine Tatsache.
+          - **Abwertende Bezeichnung** (ein Wort, das herabsetzt): „Glibberlinge“ für die Zorkianer.
+          - **Witz auf Kosten einer Gruppe** (er lacht über sie): „Wie zählt ein Zorkianer bis drei? Gar nicht.“
+      - type: text
+        text: |
+          Zwei Fragen helfen dir: **Wird über einen Menschen gesprochen oder über eine Gruppe? Wird beschrieben oder
+          bewertet?** Und: **Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?** Sachlich sagst du, was
+          ein bestimmter Mensch getan hat.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: categorization
+        id: muster
+        text: Welches Muster steckt in der Äußerung? Keine dieser Äußerungen ist wahr, jede ist ein Beispiel.
+        criterion: Art der Abwertung
+        categories: [Verallgemeinerung, Klischee, Abwertende Bezeichnung, Witz auf Kosten einer Gruppe]
+        explanation: Alle vier Muster machen aus einzelnen Menschen ein Bild von einer Gruppe.
+        items:
+          - text: "„Zorkianer lügen immer.“"
+            category: Verallgemeinerung
+            hint: Schau auf das Wort, das keine Ausnahme zulässt.
+            reason: "„immer“ und die ganze Gruppe: Das kann niemand geprüft haben."
+          - text: "„Alle Kinder der 9c stören.“"
+            category: Verallgemeinerung
+            hint: Schau auf das Wort, das keine Ausnahme zulässt.
+            reason: "„alle“ macht aus einzelnen eine ganze Klasse."
+          - text: "„Typisch Wolkenkuckucksheim-Fan: verträumt und vergesslich.“"
+            category: Klischee
+            hint: Ist das ein festes Bild, das man über die Gruppe erzählt?
+            reason: Ein festes Bild von Fans, das nicht für jeden stimmt.
+          - text: "„Zorkianer sind doch alle kleine Rechengenies.“"
+            category: Klischee
+            alsoAccepted:
+              - { category: Verallgemeinerung, reason: "Es wird auch die ganze Gruppe mit „alle“ erfasst." }
+            hint: Auch ein nettes Bild kann festgelegt sein.
+            reason: Auch ein freundliches Klischee nimmt den Einzelnen das eigene Gesicht.
+          - text: "„Na, ihr Glibberlinge?“"
+            category: Abwertende Bezeichnung
+            hint: Welches Wort setzt jemanden herab?
+            reason: Ein Wort, das die Gruppe lächerlich macht.
+          - text: "„Die Schlafmützen da drüben.“"
+            category: Abwertende Bezeichnung
+            hint: Welches Wort setzt jemanden herab?
+            reason: "„Schlafmützen“ nennt Menschen nicht beim Namen, sondern bei einem Schimpfbild."
+          - text: "„Wie viele Zorkianer braucht man für eine Glühbirne? Alle, weil keiner den Schalter findet.“"
+            category: Witz auf Kosten einer Gruppe
+            hint: Wer soll hier ausgelacht werden?
+            reason: Der Witz lebt davon, die Gruppe als dumm darzustellen.
+          - text: "„Ein Fan vom FC Wolkenkuckucksheim liest ein Buch. Nein, das war schon der Witz.“"
+            category: Witz auf Kosten einer Gruppe
+            hint: Wer soll hier ausgelacht werden?
+            reason: Gelacht wird über die Fans.
+      - type: vue-component
+        id: wertung
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          steckbriefe:
+            - wort: Glibberling
+              bedeutung: Bezeichnung für die Bewohner des Planeten Zork.
+              herkunft: Aus „glibberig“, erfundenes Wort.
+              zeit:
+                - { wann: eigener Name, was: Zorkianer }
+                - { wann: Spottname, was: Glibberling }
+              feld: wertung
+              gilt: [abwertend]
+              synonym: Zorkianer
+              hinweis: "„glibberig“ soll Ekel wecken."
+            - wort: Zorkianer
+              bedeutung: Bewohner des Planeten Zork, so nennen sie sich selbst.
+              herkunft: Nach dem Planeten Zork, erfundenes Wort.
+              zeit:
+                - { wann: eigener Name, was: Zorkianer }
+              feld: wertung
+              gilt: [neutral]
+              synonym: Glibberling
+              hinweis: Der Name sagt nur, woher jemand kommt.
+            - wort: Bolzplatzgesindel
+              bedeutung: Kinder, die auf dem Bolzplatz spielen.
+              herkunft: Zusammensetzung mit „Gesindel“, ein altes Wort für verachtete Leute.
+              zeit:
+                - { wann: nüchtern, was: Kinder vom Bolzplatz }
+                - { wann: Schimpfwort, was: Bolzplatzgesindel }
+              feld: wertung
+              gilt: [abwertend]
+              synonym: Kinder vom Bolzplatz
+              hinweis: "„Gesindel“ ist ein Wort der Verachtung."
+        examples:
+          accepted:
+            - { answer: abwertend, seed: 1 }
+          rejected:
+            - { answer: neutral, seed: 1 }
+      - type: vue-component
+        id: regler
+        component: Regler
+        props:
+          modus: einordnen
+          links: sachlich
+          rechts: abwertend
+          einordnungen:
+            - text: "Ben aus der 9c hat im Gang laut gelacht."
+              stufe: 1
+              merkmale: ["Ein bestimmter Mensch, eine beobachtbare Handlung."]
+              falsch:
+                - "Eine ganze Gruppe wird bewertet."
+                - "Ein herabsetzendes Wort."
+              hinweis: Über wen wird gesprochen, und kann man das nachprüfen?
+            - text: "Ben ist manchmal ganz schön laut."
+              stufe: 2
+              auch: [3]
+              merkmale: ["Über einen Menschen, aber mit einer Wertung wie „ganz schön“."]
+              falsch:
+                - "Eine ganze Gruppe wird bewertet."
+                - "Ein herabsetzendes Wort für eine Gruppe."
+              hinweis: Ein Mensch, aber steckt schon ein Urteil darin?
+            - text: "Die aus der 9c sind alle rücksichtslos."
+              stufe: 4
+              auch: [5]
+              merkmale: ["„alle“: Aus einzelnen wird eine ganze Gruppe mit einem Urteil."]
+              falsch:
+                - "Ein bestimmter Mensch wird genau beschrieben."
+                - "Nur eine Angabe, die man nachprüfen kann."
+              hinweis: Für wie viele Menschen soll der Satz gelten?
+            - text: "Die 9c, dieses Gesindel, hat wieder gelärmt."
+              stufe: 5
+              merkmale: ["„Gesindel“ setzt die ganze Gruppe herab."]
+              falsch:
+                - "Nur eine genaue Beobachtung."
+                - "Ein freundliches Wort."
+              hinweis: Welches Wort nennt die Menschen verächtlich?
+        examples:
+          accepted:
+            - { answer: { stufe: 1, merkmal: "Ein bestimmter Mensch, eine beobachtbare Handlung." }, seed: 1 }
+          rejected:
+            - { answer: { stufe: 4, merkmal: "Ein bestimmter Mensch, eine beobachtbare Handlung." }, seed: 1 }
+      - type: single-choice
+        id: probe
+        text: "„Die Fans vom FC Wolkenkuckucksheim werfen nach jedem Spiel Müll auf die Straße.“ Was deckt den Fehler am besten auf?"
+        explanation: Die Probe fragt nach dem Einzelnen. Schon ein Fan ohne Müll widerlegt den Satz.
+        options:
+          - text: Gilt das wirklich für jeden einzelnen Fan?
+            correct: true
+            info: Sicher nicht. Der Satz schiebt das Verhalten einiger allen zu.
+          - text: Ist der Satz höflich formuliert?
+            correct: false
+            info: Auch höflich gesagt bliebe der Satz eine Verallgemeinerung.
+          - text: Ist der Satz lang genug?
+            correct: false
+            info: Die Länge ändert nichts an der Verallgemeinerung.
+      - type: vue-component
+        id: umschreiben
+        component: Regler
+        props:
+          modus: fassung
+          links: sachlich
+          rechts: abwertend
+          botschaften:
+            - botschaft: Beim Sportfest haben zwei Leute aus der 9c vorgedrängelt.
+              ziel: 1
+              fassungen:
+                - {
+                    text: "Zwei Schüler aus der 9c haben sich beim Sportfest vorgedrängelt.",
+                    stufe: 1,
+                    hinweis: "Genau und ohne Urteil über die Gruppe.",
+                  }
+                - {
+                    text: "Die aus der 9c drängeln sich immer vor.",
+                    stufe: 4,
+                    hinweis: "„immer“ und die ganze Klasse.",
+                  }
+                - { text: "Die 9c ist eine Bande von Dränglern.", stufe: 5, hinweis: "Ein Schimpfbild für alle." }
+        examples:
+          accepted:
+            - { answer: 0, seed: 1 }
+          rejected:
+            - { answer: 1, seed: 1 }
+  - type: section
+    id: schreiben
+    title: Schreiben
+    blocks:
+      - type: open-task
+        id: genau
+        task: |
+          Schreibe die Verallgemeinerung in eine genaue Aussage um: „Die aus der 9c sind alle laut und rücksichtslos.“
+          Erzähle dabei, was du beobachtet hast: Am Dienstag hat Ben im Gang gerufen, als die 9b eine Arbeit schrieb.
+        points:
+          - text: "Du sprichst über Ben, nicht über die ganze 9c."
+            source: /diskriminierung/diskriminierung/#erklaerung
+          - text: "Du nennst, was passiert ist: das Rufen während der Arbeit."
+            source: /diskriminierung/diskriminierung/#erklaerung
+          - text: "Du lässt „alle“ und „rücksichtslos“ weg."
+            source: /diskriminierung/diskriminierung/#erklaerung
+          - text: Du schreibst ruhig und ohne Schimpfwort.
+            kind: form
+        solution: |
+          Am Dienstag hat Ben im Gang laut gerufen, während wir eine Arbeit geschrieben haben. Das hat mich gestört.
+scope: >-
+  Diskriminierende Sprache zeigt Menschen schlechter, weil sie zu einer Gruppe gezählt werden. Muster:
+  Verallgemeinerung, Klischee, abwertende Bezeichnung, Witz auf Kosten einer Gruppe. Proben: Wird über einen Menschen
+  oder eine Gruppe gesprochen, beschrieben oder bewertet, gilt es für jeden Einzelnen? Besser: sagen, was ein
+  bestimmter Mensch getan hat.
