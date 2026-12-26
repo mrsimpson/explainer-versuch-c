@@ -24,7 +24,7 @@ Leitfrage: „Warum reden wir so verschieden, und was macht das mit den anderen?
 | Diskriminierung (`diskriminierung`) | `diskriminierung` | diskriminierende-sprache |
 
 Die „Ich kann“-Sätze stehen in der Karte; nicht umformulieren. Jedes Kapitel außer 6 beginnt mit `wiederholung`
-(Recap-Seite ohne neuen Stoff).
+(Recap-Seite ohne neuen Stoff). Kapitel 6 hat keine; es verweist im Einstieg auf Kapitel 5.
 
 ## Content structure
 
@@ -40,14 +40,21 @@ Abwertende Wörter für echte Gruppen werden nie ausgeschrieben.
 
 ## Exercise patterns
 
-- `Regler` (Komponente): Modi `einordnen` (Stufe 1-5 und Merkmal), `fassung` (welche Fassung gehört auf eine
-  Stufe), `reihe` (vom linken zum rechten Pol ordnen). Aufgaben stehen im Block (`aufgaben`) oder kommen aus
-  `Stil.ts` / `Beeinflussung.ts` (`quelle`). Mehrere vertretbare Stufen: `stufen: [2, 3]`.
-- `Wortnetz` (Komponente): Modi `verbinden` (Verbindungsname je Kandidat) und `steckbrief` (`ursache` oder
-  `wertung`; `gilt` listet alle vertretbaren Antworten).
-- `Umformen` (Komponente) mit `Stil.ts`: Verbalstil und Nominalstil aus Bauplänen.
-- `ZweiEbenen` (Komponente): je Ebene eine von drei Deutungen.
-- Dazu eingebaute Übungen (`single-choice`, `multiple-choice`, `categorization`) und je Seite eine `open-task`.
+Komponenten liegen in `src/components/` (`<Name>.vue`, `.ts`, `.test.ts`). Aufgabendaten stehen unter `props` im
+Block; jeder Block hat `examples` mit `accepted` und `rejected` und festem `seed`.
+
+| Komponente | `props` | Antwort |
+|---|---|---|
+| `Regler` | `modus`, `links`, `rechts`, `mitte?`; je Modus `einordnungen` (`text`, `stufe`, `auch?`, `merkmale`, `falsch`, `hinweis`) oder `quelle: stil \| beeinflussung`; `botschaften` (`botschaft`, `ziel`, `fassungen`); `reihen` (`auftrag`, `karten`) | `einordnen`: `{stufe, merkmal}`; `fassung`: Index der Fassung; `reihe`: Indizes in neuer Reihenfolge |
+| `Wortnetz` | `modus: verbinden` mit `netze` (`kern`, `satz`, `kandidaten`: `wort`, `beziehung`, `auch?`, `grund`); `modus: steckbrief` mit `steckbriefe` (`feld: ursache \| wertung`, `gilt` = alle vertretbaren Werte) | Liste der Verbindungsnamen; ein Wert |
+| `Umformen` | `art: auswahl \| karten`; Aufgaben aus `Stil.ts` (Verbal- und Nominalstil aus Bauplänen) | siehe `Umformen.ts` |
+| `ZweiEbenen` | `aufgaben` (Gespräche mit je drei Deutungen für Sache und Beziehung) | `{sache, beziehung}` |
+
+`Stil.ts` (Wörter und Baupläne) und `Beeinflussung.ts` (Themen und Mittel) erzeugen Aufgaben aus dem `seed`; neue
+Einträge dort müssen die Tests über viele Seeds bestehen. `Zufall.ts` liefert den Zufall mit `seed`.
+
+Dazu eingebaute Übungen (`single-choice`, `multiple-choice`, `true-false`, `matching`, `categorization`) und je
+Seite eine `open-task`, deren `points` auf den Abschnitt `#erklaerung` verweisen.
 
 ## Figures
 
@@ -68,4 +75,8 @@ gegebenenfalls `wiederholung` davor. 3. Übungen aus den Mustern oben, mit `exam
 
 ## Rules learned from mistakes
 
-None yet.
+- Ein Hinweis in `categorization` nennt nie die Kategorie selbst.
+- Jede Kategorie braucht mindestens zwei Einträge.
+- Tabellen: höchstens zwei Spalten mit kurzen Einträgen, sonst sind sie bei 360 px zu breit; eher eine Liste.
+- Die erste Übung oder Tabelle steht früh auf der Seite, nicht hinter vielen Textblöcken.
+- Beispiele zu Abwertung nutzen erfundene Gruppen; ein Klischee wird immer als Klischee benannt.

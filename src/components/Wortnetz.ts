@@ -65,8 +65,8 @@ export interface Steckbrief {
 }
 export interface Props {
   modus: "verbinden" | "steckbrief";
-  netze?: Netz[];
-  steckbriefe?: Steckbrief[];
+  netze?: Netz[] | undefined;
+  steckbriefe?: Steckbrief[] | undefined;
 }
 
 export type Task =

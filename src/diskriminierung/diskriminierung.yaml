@@ -13,6 +13,20 @@ blocks:
 
           Im [Kapitel Manipulation](/manipulation/beeinflussen/) hast du Verallgemeinerung und Schlagwort kennengelernt.
           Hier siehst du, was sie mit Menschen machen.
+      - type: single-choice
+        id: probe
+        text: "„Die Fans vom FC Wolkenkuckucksheim werfen nach jedem Spiel Müll auf die Straße.“ Was deckt den Fehler am besten auf?"
+        explanation: Die Probe fragt nach dem Einzelnen. Schon ein Fan ohne Müll widerlegt den Satz.
+        options:
+          - text: Gilt das wirklich für jeden einzelnen Fan?
+            correct: true
+            info: Sicher nicht. Der Satz schiebt das Verhalten einiger allen zu.
+          - text: Ist der Satz höflich formuliert?
+            correct: false
+            info: Auch höflich gesagt bliebe der Satz eine Verallgemeinerung.
+          - text: Ist der Satz lang genug?
+            correct: false
+            info: Die Länge ändert nichts an der Verallgemeinerung.
   - type: section
     id: erklaerung
     title: Vier Muster
@@ -21,18 +35,12 @@ blocks:
         text: |
           **Diskriminieren** heißt, Menschen schlechter zu behandeln oder darzustellen, weil man sie zu einer Gruppe
           zählt. Sprache tut das auf vier Arten. Die Beispiele hier nutzen erfundene Gruppen.
-      - type: text
-        text: |
+
           - **Verallgemeinerung** (eine ganze Gruppe): „Alle Zorkianer sind geizig.“
           - **Klischee** (ein festes Bild, das nicht für alle stimmt): „Fans des FC Wolkenkuckucksheim weinen bei jedem
             Spiel.“ Das ist ein Klischee, keine Tatsache.
           - **Abwertende Bezeichnung** (ein Wort, das herabsetzt): „Glibberlinge“ für die Zorkianer.
           - **Witz auf Kosten einer Gruppe** (er lacht über sie): „Wie zählt ein Zorkianer bis drei? Gar nicht.“
-      - type: text
-        text: |
-          Zwei Fragen helfen dir: **Wird über einen Menschen gesprochen oder über eine Gruppe? Wird beschrieben oder
-          bewertet?** Und: **Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?** Sachlich sagst du, was
-          ein bestimmter Mensch getan hat.
   - type: section
     id: uebung
     title: Üben
@@ -78,6 +86,11 @@ blocks:
             category: Witz auf Kosten einer Gruppe
             hint: Wer soll hier ausgelacht werden?
             reason: Gelacht wird über die Fans.
+      - type: text
+        text: |
+          Zwei Fragen helfen dir: **Wird über einen Menschen gesprochen oder über eine Gruppe? Wird beschrieben oder
+          bewertet?** Und: **Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?** Sachlich sagst du, was
+          ein bestimmter Mensch getan hat.
       - type: vue-component
         id: wertung
         component: Wortnetz
@@ -161,20 +174,6 @@ blocks:
             - { answer: { stufe: 1, merkmal: "Ein bestimmter Mensch, eine beobachtbare Handlung." }, seed: 1 }
           rejected:
             - { answer: { stufe: 4, merkmal: "Ein bestimmter Mensch, eine beobachtbare Handlung." }, seed: 1 }
-      - type: single-choice
-        id: probe
-        text: "„Die Fans vom FC Wolkenkuckucksheim werfen nach jedem Spiel Müll auf die Straße.“ Was deckt den Fehler am besten auf?"
-        explanation: Die Probe fragt nach dem Einzelnen. Schon ein Fan ohne Müll widerlegt den Satz.
-        options:
-          - text: Gilt das wirklich für jeden einzelnen Fan?
-            correct: true
-            info: Sicher nicht. Der Satz schiebt das Verhalten einiger allen zu.
-          - text: Ist der Satz höflich formuliert?
-            correct: false
-            info: Auch höflich gesagt bliebe der Satz eine Verallgemeinerung.
-          - text: Ist der Satz lang genug?
-            correct: false
-            info: Die Länge ändert nichts an der Verallgemeinerung.
       - type: vue-component
         id: umschreiben
         component: Regler

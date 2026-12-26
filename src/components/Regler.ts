@@ -40,12 +40,12 @@ export interface Props {
   links: string;
   rechts: string;
   /** Name der mittleren Stufe. */
-  mitte?: string;
-  einordnungen?: Einordnung[];
-  botschaften?: Botschaft[];
-  reihen?: Reihe[];
+  mitte?: string | undefined;
+  einordnungen?: Einordnung[] | undefined;
+  botschaften?: Botschaft[] | undefined;
+  reihen?: Reihe[] | undefined;
   /** Aufgaben zum Einordnen aus einem Bauplan statt aus der Liste. */
-  quelle?: "stil" | "beeinflussung";
+  quelle?: "stil" | "beeinflussung" | undefined;
 }
 
 export type Task = { links: string; rechts: string } & (
